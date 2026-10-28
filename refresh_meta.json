@@ -2,10 +2,10 @@
   "catalog_source": "https://openrouter.ai/api/v1/models",
   "rankings_source": "https://openrouter.ai/api/v1/datasets/rankings-daily",
   "rankings_meta": {
-    "as_of": "2026-10-16T16:10:56.603Z",
+    "as_of": "2026-10-28T00:06:59.205Z",
     "version": "v1",
     "start_date": "2026-01-01",
-    "end_date": "2026-10-15"
+    "end_date": "2026-10-27"
   },
   "month_snapshot_used_for_volume": false,
   "month_snapshot_meta": null,
@@ -22,20 +22,20 @@
   },
   "volume_method": "avg_monthly_tokens = round(sum of observed daily total_tokens / (distinct days in the rankings window / (365.2425/12))). Each day contributes only its top 50 model_permaslug rows; the aggregated other row is not expanded. Days a family misses the top 50 are censored, not filled with zeros, so the average is a lower bound.",
   "volume": {
-    "ranking_rows": 14688,
-    "other_rows": 288,
+    "ranking_rows": 15300,
+    "other_rows": 300,
     "skipped_stealth": 113,
     "skipped_non_llm": 0,
-    "skipped_unpriced_or_unmatched": 1853,
+    "skipped_unpriced_or_unmatched": 1905,
     "window_start": "2026-01-01",
-    "window_end": "2026-10-15",
-    "window_days": 288,
-    "month_equivalents": 9.462206616152283,
-    "priced_families": 171,
+    "window_end": "2026-10-27",
+    "window_days": 300,
+    "month_equivalents": 9.856465225158628,
+    "priced_families": 176,
     "unmatched_top": [
       {
         "model_permaslug": "typesafe/jev-1.13-20260917",
-        "observed_tokens": 11448399635936
+        "observed_tokens": 16504550316470
       },
       {
         "model_permaslug": "xiaomi/mimo-v2-pro-20260318",
@@ -50,6 +50,10 @@
         "observed_tokens": 5656432571601
       },
       {
+        "model_permaslug": "dots-studio/dots-3-note-preview-20260813:free",
+        "observed_tokens": 4610884974871
+      },
+      {
         "model_permaslug": "inclusionai/ling-3.0-flash-fin-20260827:free",
         "observed_tokens": 4395839289028
       },
@@ -58,8 +62,8 @@
         "observed_tokens": 3741709025402
       },
       {
-        "model_permaslug": "dots-studio/dots-3-note-preview-20260813:free",
-        "observed_tokens": 3485359034145
+        "model_permaslug": "typesafe/jev-1.14-20261014",
+        "observed_tokens": 2739545114033
       },
       {
         "model_permaslug": "google/gemini-2.0-flash-001",
@@ -108,30 +112,29 @@
       {
         "model_permaslug": "nex-agi/nex-n2-pro:free",
         "observed_tokens": 1073625555445
-      },
-      {
-        "model_permaslug": "openai/text-embedding-3-small",
-        "observed_tokens": 1042363080213
       }
     ]
   },
   "selection": {
-    "ranked": 166,
-    "retained": 14,
+    "ranked": 165,
+    "retained": 15,
     "benchmark_cohort": 0,
     "pinned_only": 0,
     "pinned_marked": 14,
-    "stale": [],
+    "stale": [
+      "arcee-ai/trinity-large-thinking",
+      "deepseek/deepseek-r1"
+    ],
     "price_overrides": [
       "qwen/qwen3.8-27b"
     ],
     "cohort_ids": [],
     "rows": 180,
     "top_requested": 200,
-    "ranked_shortfall": 34
+    "ranked_shortfall": 35
   },
-  "limitation": "Refresh restricted to 180 existing models. 166 have observed usage in the censored daily top-50 feed. Unobserved models retain prior volumes or nominal placeholders; missing daily ranks are not measured zero usage. No new models were added.",
+  "limitation": "Refresh restricted to 180 existing models. 165 have observed usage in the censored daily top-50 feed. Unobserved models retain prior volumes or nominal placeholders; missing daily ranks are not measured zero usage. No new models were added.",
   "existing_models_only": true,
-  "retrieved_at": "2026-10-16T16:10:57.054754+00:00",
+  "retrieved_at": "2026-10-28T00:07:00.935653+00:00",
   "curated_scores_preserved": true
 }
