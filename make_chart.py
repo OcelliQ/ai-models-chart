@@ -179,14 +179,14 @@ LABEL_PLACEMENTS = {
     "qwen/qwen3.8-27b": ((20, 0), "left"),
     "deepseek/deepseek-v4.1-flash-1017": ((-20, 20), "right"),
     "anthropic/claude-haiku-5.5": ((0, 20), "right"),
-    "moonshotai/kimi-k3.1-pro": ((-18, 24), "right"),
+    "moonshotai/kimi-k3.1-pro": ((-10, 12), "right"),
     "openai/gpt-6.1-terra": ((-28, 26), "right"),
     "google/gemini-4-hydrogen": ((18, 20), "left"),
     "openai/gpt-6.2-sol": ((-16, -28), "right"),
     "google/gemini-4-neon": ((-18, 26), "right"),
     "anthropic/claude-fable-5.2": ((-20, 24), "right"),
     "openai/gpt-6.2-astra": ((-20, -20), "right"),
-    "amazon/ergo-1.0": ((-32, 24), "right"),
+    "amazon/ergo-1.0": ((0, 42), "center"),
 }
 
 # marker size encodes avg_monthly_tokens, log-scaled, capped at a max
@@ -432,10 +432,10 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
             ax.axhline(prior_max, color=INK_SECONDARY, linewidth=1.1, linestyle="--", zorder=2)
             cutoff_label = f"{PROGRESS_INDEX_CUTOFF.day} {PROGRESS_INDEX_CUTOFF:%b %Y}"
             ax.text(
-                0.98, prior_max + 3,
+                0.02, prior_max + 3,
                 f"Pre-{cutoff_label} max: {prior_max:.0f}",
                 transform=ax.get_yaxis_transform(), color=INK_SECONDARY,
-                fontsize=8.5, va="bottom", ha="right", zorder=5,
+                fontsize=8.5, va="bottom", ha="left", zorder=5,
                 bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 1.5},
             )
 
