@@ -1,14 +1,14 @@
 {
   "canonical_id": "z-ai/glm-4.7-flash",
   "status": "unknown",
-  "total_params_b": null,
+  "total_params_b": 31,
   "weights_gib": null,
   "required_memory_gib": null,
-  "quantization": "unknown",
+  "quantization": "~4-bit full model",
   "context_tokens": 108000,
   "sources": [
     "https://huggingface.co/zai-org/GLM-4.7-Flash"
   ],
-  "notes": "Exact official model page found but no source-reported total parameter count in available card/config evidence; avoid fabricating one. Thus no defensible 4-bit weight or resident-memory estimate is available.",
-  "checked_on": "2026-10-02"
+  "notes": "Official repo is a 30B-A3B MoE; HF safetensors metadata shows ~31B total. No measured resident-memory figure was saved, so the chart uses the parameter fallback.",
+  "checked_on": "2026-12-02"
 }

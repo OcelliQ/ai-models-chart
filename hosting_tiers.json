@@ -89,6 +89,18 @@
         "https://github.com/coolbho3k/DeepSeek-v4.1-Flash-2x-DGX-Spark"
       ],
       "notes": "User-approved ≤S$25k two-Spark override based on community local-serving recipes using approximately 2.9–3-bit quantization and disk-backed Engram tables. Exception to the default 4-bit/all-resident fallback. Total parameter count remains 748B; saved full-resident memory research is preserved separately and does not describe this configuration. One 108K-token session is budgeted in this chart tier. Recipe performance and quality are reported by the authors, not independently reproduced; the original AAII score is not verified for this quantized deployment. Cost is an indicative SGD band, not a vendor quote."
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "hardware_tier": "large_desktop",
+      "quantization": "EXL3 approximately 2.9–3 bpw, with disk-backed native Engram tables",
+      "checked_on": "2026-12-02",
+      "sources": [
+        "https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-EXL3-2x-DGX-Sparks",
+        "https://github.com/coolbho3k/DeepSeek-v4.1-Flash-2x-DGX-Spark",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash"
+      ],
+      "notes": "Carries over the user-approved ≤S$25k two-Spark V4.1 Flash override. DeepSeek describes 1017 as a minor update with the same config, architecture and tokenizer (748B: 552B backbone + 196B Engram), so the same ~2.9–3-bit EXL3 recipes with disk-backed Engram tables should apply, but the published recipes were built from the pre-1017 weights and do not test this checkpoint. One 108K-token session is budgeted. Cost is an indicative SGD band, not a vendor quote."
     }
   }
 }

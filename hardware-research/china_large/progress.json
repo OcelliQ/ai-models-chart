@@ -32,5 +32,12 @@
     "deepseek/deepseek-r1"
   ],
   "next_ids": [],
-  "parameter_counts_csv_saved": true
+  "parameter_counts_csv_saved": true,
+  "done": [
+    "deepseek/deepseek-v4.1-flash-1017",
+    "deepseek/deepseek-v3.2-exp",
+    "deepseek/deepseek-r1-0528",
+    "minimax/minimax-m3.1-flash",
+    "moonshotai/kimi-k3.1-pro"
+  ]
 }

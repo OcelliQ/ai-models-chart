@@ -177,7 +177,8 @@ NEVER_LABEL = {"openai/gpt-6.1-terra"}
 # Position labels around crowded points.
 LABEL_PLACEMENTS = {
     "qwen/qwen3.8-27b": ((20, 0), "left"),
-    "deepseek/deepseek-v4.1-flash-1017": ((-20, 20), "right"),
+    "deepseek/deepseek-v4.1-flash-1017": ((-22, 0), "right"),
+    "deepseek/deepseek-v4.1-flash": ((-22, 22), "right"),
     "anthropic/claude-haiku-5.5": ((0, 20), "right"),
     "moonshotai/kimi-k3.1-pro": ((-10, 12), "right"),
     "google/gemini-4-hydrogen": ((18, 20), "left"),
