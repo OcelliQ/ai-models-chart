@@ -173,14 +173,13 @@ ALWAYS_LABEL = {
     "moonshotai/kimi-k3.1-pro",
     "openai/gpt-6.2-astra",
 }
-NEVER_LABEL = set()
+NEVER_LABEL = {"openai/gpt-6.1-terra"}
 # Position labels around crowded points.
 LABEL_PLACEMENTS = {
     "qwen/qwen3.8-27b": ((20, 0), "left"),
     "deepseek/deepseek-v4.1-flash-1017": ((-20, 20), "right"),
     "anthropic/claude-haiku-5.5": ((0, 20), "right"),
     "moonshotai/kimi-k3.1-pro": ((-10, 12), "right"),
-    "openai/gpt-6.1-terra": ((-28, 26), "right"),
     "google/gemini-4-hydrogen": ((18, 20), "left"),
     "openai/gpt-6.2-sol": ((-16, -28), "right"),
     "google/gemini-4-neon": ((-18, 26), "right"),
