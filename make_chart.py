@@ -1,7 +1,7 @@
-"""Render the cost-vs-intelligence scatter.
+"""Render the cost-vs-Progress-Index scatter.
 
 X: price of a 100K-input / 8K-output task, log scale
-Y: Artificial Analysis Intelligence Index
+Y: Artificial Analysis Progress Index v1
 
 Marker size encodes avg_monthly_tokens: log-scaled, capped at MAX_MARKER_PX
 diameter, floored at MIN_MARKER_PX. The same log scale is shared across
@@ -89,7 +89,7 @@ STEM_AGE = "cost-vs-aaii-by-age"
 STEM_HARDWARE = "cost-vs-aaii-by-hardware"
 PNG_DPI = 300
 AGE_MAX_MONTHS = 12
-INTELLIGENCE_CUTOFF = date(2026, 6, 9)
+PROGRESS_INDEX_CUTOFF = date(2026, 6, 9)
 AGE_CMAP = LinearSegmentedColormap.from_list(
     "plasma_age", [plt.get_cmap("plasma")(0.7 * (1 - i / 255)) for i in range(256)],
 )
@@ -177,16 +177,16 @@ NEVER_LABEL = set()
 # Position labels around crowded points.
 LABEL_PLACEMENTS = {
     "qwen/qwen3.8-27b": ((20, 0), "left"),
-    "deepseek/deepseek-v4.1-flash-1017": ((-20, 0), "right"),
+    "deepseek/deepseek-v4.1-flash-1017": ((-20, 20), "right"),
     "anthropic/claude-haiku-5.5": ((0, 20), "right"),
-    "moonshotai/kimi-k3.1-pro": ((0, 20), "right"),
-    "openai/gpt-6.1-terra": ((0, 20), "right"),
-    "google/gemini-4-hydrogen": ((0, 20), "right"),
-    "openai/gpt-6.2-sol": ((0, 20), "right"),
-    "google/gemini-4-neon": ((0, 20), "right"),
-    "anthropic/claude-fable-5.2": ((-14, 0), "right"),
-    "openai/gpt-6.2-astra": ((0, -20), "right"),
-    "amazon/ergo-1.0": ((-14, 0), "right"),
+    "moonshotai/kimi-k3.1-pro": ((-18, 24), "right"),
+    "openai/gpt-6.1-terra": ((-28, 26), "right"),
+    "google/gemini-4-hydrogen": ((18, 20), "left"),
+    "openai/gpt-6.2-sol": ((-16, -28), "right"),
+    "google/gemini-4-neon": ((-18, 26), "right"),
+    "anthropic/claude-fable-5.2": ((-20, 24), "right"),
+    "openai/gpt-6.2-astra": ((-20, -20), "right"),
+    "amazon/ergo-1.0": ((-32, 24), "right"),
 }
 
 # marker size encodes avg_monthly_tokens, log-scaled, capped at a max
@@ -217,14 +217,14 @@ def prepare_rows():
     # cannot be represented on a logarithmic price axis.
     rows = [
         r for r in rows
-        if r["aaii"] and r["price_per_task_100k_in_8k_out"]
+        if r["progress_index_v1"] and r["price_per_task_100k_in_8k_out"]
         and float(r["price_per_task_100k_in_8k_out"]) > 0
         and (r["volume_status"] == "observed" or r["canonical_id"] == "amazon/ergo-1.0")
     ]
 
     for r in rows:
         r["_price"] = float(r["price_per_task_100k_in_8k_out"])
-        r["_aaii"] = float(r["aaii"])
+        r["_progress_index_v1"] = float(r["progress_index_v1"])
         r["_lab"] = LAB_NAMES.get(r["canonical_id"].split("/")[0], r["canonical_id"].split("/")[0])
 
     measured = [int(r["avg_monthly_tokens"]) for r in rows if r["volume_status"] == "observed"]
@@ -249,7 +249,7 @@ def prepare_rows():
 
 
 def compute_labels(rows):
-    """Pareto frontier (lower price AND higher AAII is strictly better) plus
+    """Pareto frontier (lower price AND higher Progress Index is strictly better) plus
     ALWAYS_LABEL, restricted to whatever subset of rows is passed in -- so a
     filtered chart (e.g. open-weights only) doesn't label a point that isn't
     actually plotted on it."""
@@ -262,9 +262,9 @@ def compute_labels(rows):
     best_score = -math.inf
     for price in sorted(by_price):
         best_at_price = max(
-            by_price[price], key=lambda r: (r["_aaii"], r["canonical_id"])
+            by_price[price], key=lambda r: (r["_progress_index_v1"], r["canonical_id"])
         )
-        highest = best_at_price["_aaii"]
+        highest = best_at_price["_progress_index_v1"]
         if highest > best_score:
             frontier.append(best_at_price)
             best_score = highest
@@ -344,7 +344,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         points = [r for r in rows if predicate(r) and r["canonical_id"] != "openai/gpt-6-astra"]
         muted = label == "Other"
         ax.scatter(
-            [r["_price"] for r in points], [r["_aaii"] for r in points],
+            [r["_price"] for r in points], [r["_progress_index_v1"] for r in points],
             s=[r["_size"] for r in points], facecolors=color,
             alpha=marker_alpha / 2 if muted else marker_alpha, label=label,
             edgecolors=SURFACE, linewidths=1.1, zorder=3,
@@ -354,7 +354,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
     if groups and astra is not None:
         _, color, label = next(group for group in groups if group[0](astra))
         ax.scatter(
-            [astra["_price"]], [astra["_aaii"]], s=[astra["_size"]], color=color,
+            [astra["_price"]], [astra["_progress_index_v1"]], s=[astra["_size"]], color=color,
             alpha=marker_alpha / 2 if label == "Other" else marker_alpha,
             edgecolors=SURFACE, linewidths=1.1, zorder=3.1,
         )
@@ -365,14 +365,14 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         unknown = [r for r in rows if r.get("_months_ago") is None]
         if dated:
             ax.scatter(
-                [r["_price"] for r in dated], [r["_aaii"] for r in dated],
+                [r["_price"] for r in dated], [r["_progress_index_v1"] for r in dated],
                 s=[r["_size"] for r in dated], c=[r["_months_ago"] for r in dated],
                 cmap=AGE_CMAP, norm=Normalize(0, AGE_MAX_MONTHS, clip=True),
                 alpha=0.85, edgecolors=SURFACE, linewidths=1.1, zorder=3,
             )
         if unknown:
             ax.scatter(
-                [r["_price"] for r in unknown], [r["_aaii"] for r in unknown],
+                [r["_price"] for r in unknown], [r["_progress_index_v1"] for r in unknown],
                 s=[r["_size"] for r in unknown], color=COLOR_OTHER,
                 alpha=0.85, label="Listing date unknown", edgecolors=SURFACE,
                 linewidths=1.1, zorder=3,
@@ -385,7 +385,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         offset, alignment = LABEL_PLACEMENTS.get(r["canonical_id"], ((6, 5), "left"))
         ax.annotate(
             label,
-            (r["_price"], r["_aaii"]),
+            (r["_price"], r["_progress_index_v1"]),
             textcoords="offset points",
             xytext=offset, ha=alignment,
             va="center" if offset[1] == 0 else "baseline",
@@ -395,7 +395,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
             if r["canonical_id"] in {
                 "amazon/ergo-1.0", "moonshotai/kimi-k3.1-pro",
                 "openai/gpt-6.2-astra",
-            } else None,
+            } or max(abs(offset[0]), abs(offset[1])) >= 40 else None,
             zorder=4,
         )
 
@@ -405,7 +405,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         color=INK_SECONDARY, fontsize=13,
     )
     ax.set_ylabel(
-        "Artificial Analysis Intelligence Index v5",
+        "Artificial Analysis Progress Index v1",
         color=INK_SECONDARY, fontsize=13,
     )
 
@@ -418,23 +418,25 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
     ax.tick_params(colors=INK_MUTED, labelsize=11)
 
     ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"${v:.3f}" if v < 0.01 else f"${v:.2f}"))
-    ax.set_ylim(top=70)
+    score_ceiling = max(r["_progress_index_v1"] for r in rows)
+    ax.set_ylim(top=math.ceil((score_ceiling + 45) / 10) * 10)
 
     if age_as_of is not None:
         prior_scores = [
-            r["_aaii"] for r in rows
+            r["_progress_index_v1"] for r in rows
             if r.get("_listed_date")
-            and date.fromisoformat(r["_listed_date"]) < INTELLIGENCE_CUTOFF
+            and date.fromisoformat(r["_listed_date"]) < PROGRESS_INDEX_CUTOFF
         ]
         if prior_scores:
             prior_max = max(prior_scores)
             ax.axhline(prior_max, color=INK_SECONDARY, linewidth=1.1, linestyle="--", zorder=2)
-            cutoff_label = f"{INTELLIGENCE_CUTOFF.day} {INTELLIGENCE_CUTOFF:%b %Y}"
+            cutoff_label = f"{PROGRESS_INDEX_CUTOFF.day} {PROGRESS_INDEX_CUTOFF:%b %Y}"
             ax.text(
-                0.98, prior_max + 1,
-                f"Highest intelligence prior to {cutoff_label}",
+                0.98, prior_max + 3,
+                f"Pre-{cutoff_label} max: {prior_max:.0f}",
                 transform=ax.get_yaxis_transform(), color=INK_SECONDARY,
-                fontsize=9.5, va="bottom", ha="right", zorder=5,
+                fontsize=8.5, va="bottom", ha="right", zorder=5,
+                bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 1.5},
             )
 
     if hardware_tiers is not None:

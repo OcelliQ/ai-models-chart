@@ -249,7 +249,8 @@
     "matched_rows": 67,
     "evaluated_variants": 161,
     "includes_deprecated": true,
-    "configuration_selection": "Highest published v5.0.2 score per matched checkpoint"
+    "configuration_selection": "Highest published v5.0.2 score per matched checkpoint",
+    "role": "historical reference; not the active chart score"
   },
   "activity_refresh": {
     "window_start": "2026-11-02",
@@ -268,5 +269,19 @@
       "absent_catalog": 21
     }
   },
-  "rankings_volume_method": "avg_monthly_tokens = round(sum of observed daily total_tokens / (distinct days in the rankings window / (365.2425/12))). Each day contributes only its top 50 model_permaslug rows; the aggregated other row is not expanded. Days a family misses the top 50 are censored, not filled with zeros, so the average is a lower bound."
+  "rankings_volume_method": "avg_monthly_tokens = round(sum of observed daily total_tokens / (distinct days in the rankings window / (365.2425/12))). Each day contributes only its top 50 model_permaslug rows; the aggregated other row is not expanded. Days a family misses the top 50 are censored, not filled with zeros, so the average is a lower bound.",
+  "progress_snapshot": {
+    "index": "Artificial Analysis Progress Index",
+    "index_version": "1",
+    "retrieved_on": "2026-12-02",
+    "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index",
+    "score_csv": "progress_index_v1.csv",
+    "plotted_releases": 162,
+    "configuration_selection": "Highest published Progress Index score among available effort variants per matched release, rounded to one decimal.",
+    "matching": "Matched release or checkpoint identity, positive task price, and observed 30-day activity; ambiguous checkpoints excluded.",
+    "volume_evidence_csv": "openrouter_activity.csv",
+    "volume_window_start": "2026-11-02",
+    "volume_window_end": "2026-12-01",
+    "historical_intelligence_index_reference": "intelligence_snapshot"
+  }
 }

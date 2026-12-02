@@ -88,7 +88,7 @@ def main():
             curated_scores_preserved=True,
         )
         # The new request does not fetch benchmarks; retain their historical provenance.
-        for field in ("benchmark_source", "benchmark_meta", "intelligence_snapshot"):
+        for field in ("benchmark_source", "benchmark_meta", "intelligence_snapshot", "progress_snapshot"):
             meta[field] = previous_meta.get(field)
         (HERE / "refresh_meta.json").write_text(json.dumps(meta, indent=2) + "\n")
         subprocess.run([sys.executable, str(HERE / "build_dataset.py")], check=True)

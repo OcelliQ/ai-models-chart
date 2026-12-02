@@ -170,7 +170,7 @@ def main():
     writer.writeheader()
     writer.writerows(rows)
     atomic_write(HERE / "model_hardware.csv", output.getvalue())
-    scored_ids = {m["canonical_id"] for m in models if m["aaii"]}
+    scored_ids = {m["canonical_id"] for m in models if m["progress_index_v1"]}
     counts = Counter(r["hardware_tier"] or r["hosting_status"] for r in rows if r["canonical_id"] in scored_ids)
     print(f"wrote model_hardware.csv: {len(rows)} rows; scored classifications: {dict(counts)}")
 

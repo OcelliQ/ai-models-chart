@@ -1,205 +1,205 @@
-canonical_id,display_name,price_per_m_input,price_per_m_output,price_per_task_100k_in_8k_out,aaii,open_weights,country,avg_monthly_tokens,context_length,notes,price_status,inclusion,volume_status,pinned,openrouter_id,volume_rank,observed_days
-deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,0.02,0.2,0.0036,32.4,true,China,314786321027925,1048576,AAII v5.0.2: DeepSeek V4.1 Flash 1017 (Max). https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017,live,benchmark_cohort,observed,false,deepseek/deepseek-v4.1-flash-1017,,30
-deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,0.051,0.567,0.0096,,true,China,66326981038835,1048576,,live,ranked,observed,false,deepseek/deepseek-v4.1-flash,,30
-z-ai/glm-5.3-flash,GLM 5.3 Flash,0.15,0.5,0.019,27.7,true,China,52667579896625,1048576,AAII v5.0.2: GLM-5.3-Flash (Max). https://artificialanalysis.ai/models/glm-5-3-flash,live,ranked,observed,true,z-ai/glm-5.3-flash,,30
-tencent/hy4,Tencent Hy4,0.417,1.2505,0.0517,34.6,true,China,38623927147449,1048576,AAII v5.0.2: Tencent Hy4. https://artificialanalysis.ai/models/tencent-hy4,live,benchmark_cohort,observed,false,tencent/hy4,,28
-openai/gpt-6-luna,GPT-6 Luna,0.1,0.5,0.014,27.9,false,USA,33004571200540,1050000,AAII v5.0.2: GPT-6 Luna (Max). https://artificialanalysis.ai/models/gpt-6-luna,live,ranked,observed,false,openai/gpt-6-luna,,30
-anthropic/claude-opus-5.5,Claude Opus 5.5,4,20,0.56,59.1,false,USA,29902584209015,1000000,"AAII v5.0.2: Claude Opus 5.5 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-opus-5-5",live,ranked,observed,true,anthropic/claude-opus-5.5,,30
-minimax/minimax-m3.1-flash,MiniMax-M3.1-Flash,0.15,0.6,0.0198,29.1,true,China,19002809089063,1048576,AAII v5.0.2: MiniMax-M3.1-Flash. https://artificialanalysis.ai/models/minimax-m3-1-flash,live,benchmark_cohort,observed,false,minimax/minimax-m3.1-flash,,30
-stepfun/step-5-preview,Step 5 Preview,1,2.7,0.1216,28.5,true,China,18320543667208,262144,AAII v5.0.2: Step 5 Preview. https://artificialanalysis.ai/models/step-5-preview,live,ranked,observed,false,stepfun/step-5-preview,,30
-moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,0.253,8.8,0.0957,46.6,true,China,17720465934350,1048576,AAII v5.0.2: Kimi K3.1 Pro. https://artificialanalysis.ai/models/kimi-k3-1-pro,live,benchmark_cohort,observed,false,moonshotai/kimi-k3.1-pro,,30
-z-ai/glm-5.3,GLM 5.3,0.0699,1.4,0.0182,31.6,true,China,16579984444451,1048576,AAII v5.0.2: GLM-5.3 (Max). https://artificialanalysis.ai/models/glm-5-3,live,ranked,observed,true,z-ai/glm-5.3,,30
-xiaomi/mimo-v2.6-flash,MiMo-V2.6-Flash,0.14,0.28,0.0162,26.8,true,China,13758094798309,1048576,AAII v5.0.2: MiMo-V2.6-Flash. https://artificialanalysis.ai/models/mimo-v2-6-flash,live,ranked,observed,false,xiaomi/mimo-v2.6-flash,,30
-meta/muse-spark-1.3-contributor,Muse Spark 1.3 Contributor,0.1,0.2,0.0116,,false,,13348340835773,1048576,,live,ranked,observed,false,meta/muse-spark-1.3-contributor,,30
-openai/gpt-6.1-sol,GPT-6.1 Sol,2,10,0.28,54.7,false,USA,12863568649107,1050000,AAII v5.0.2: GPT-6.1 Sol (Max). https://artificialanalysis.ai/models/gpt-6-1-sol,live,ranked,observed,true,openai/gpt-6.1-sol,,30
-deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,0.0456,0.27,0.0067,,true,China,12626086204679,1048576,,live,ranked,observed,false,deepseek/deepseek-v4-flash-0731,,30
-anthropic/claude-haiku-5.5,Claude Haiku 5.5,0.1,0.5,0.014,36.5,false,USA,12401551464248,1000000,AAII v5.0.2: Claude Haiku 5.5 (Max). https://artificialanalysis.ai/models/claude-haiku-5-5,live,ranked,observed,false,anthropic/claude-haiku-5.5,,30
-anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,2,10,0.28,54.7,false,USA,11317744800831,1000000,"AAII v5.0.2: Claude Sonnet 5.5 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-sonnet-5-5",live,ranked,observed,true,anthropic/claude-sonnet-5.5,,30
-deepseek/deepseek-v4-flash,DeepSeek V4 Flash 0423,0.12,0.17,0.0134,,true,China,8820389711209,1048576,,live,ranked,observed,false,deepseek/deepseek-v4-flash,,30
-openai/gpt-5.6-luna,GPT-5.6 Luna,0.2,1.2,0.0296,23.8,false,USA,7507694639592,1050000,AAII v5.0.2: GPT-5.6 Luna (Max). https://artificialanalysis.ai/models/gpt-5-6-luna,live,ranked,observed,false,openai/gpt-5.6-luna,,30
-google/gemini-3.8-flash,Gemini 3.8 Flash,0.825,4.125,0.1155,30.7,false,USA,6953015842606,1048576,AAII v5.0.2: Gemini 3.8 Flash (High). https://artificialanalysis.ai/models/gemini-3-8-flash,live,ranked,observed,false,google/gemini-3.8-flash,,30
-moonshotai/kimi-k3,Kimi K3,0.192,16,0.1472,17.4,true,China,5069708808664,1048576,AAII v5.0.2: Kimi K3 (Low). https://artificialanalysis.ai/models/kimi-k3,live,ranked,observed,true,moonshotai/kimi-k3,,30
-google/gemini-4-neon,Gemini 4 Neon,3,15,0.42,61.5,false,USA,4666833316129,1048576,AAII v5.0.2: Gemini 4 Neon (Xhigh). https://artificialanalysis.ai/models/gemini-4-neon,live,benchmark_cohort,observed,false,google/gemini-4-neon,,14
-tencent/hy3,Hy3,0.132,0.528,0.0174,,true,China,4586498694437,262144,,live,ranked,observed,false,tencent/hy3,,30
-openai/gpt-6.1-terra,GPT-6.1 Terra,1,5,0.14,51.4,false,USA,4472147009603,1050000,AAII v5.0.2: GPT-6.1 Terra (Max). https://artificialanalysis.ai/models/gpt-6-1-terra,live,benchmark_cohort,observed,false,openai/gpt-6.1-terra,,30
-qwen/qwen3.8-flash,Qwen3.8 Flash,0.15,0.47,0.0188,28.5,true,China,4461978441842,1000000,AAII v5.0.2: Qwen3.8-Flash-Next. https://artificialanalysis.ai/models/qwen3-8-flash-next,live,ranked,observed,false,qwen/qwen3.8-flash,,30
-google/gemini-4-carbon,Gemini 4 Carbon,4,20,0.56,60.1,false,USA,4375773919549,1048576,AAII v5.0.2: Gemini 4 Carbon (High). https://artificialanalysis.ai/models/gemini-4-carbon,live,benchmark_cohort,observed,false,google/gemini-4-carbon,,22
-z-ai/glm-5.2,GLM 5.2,0.007,5.8,0.0471,,true,China,4008819924785,1048576,,live,ranked,observed,false,z-ai/glm-5.2,,30
-xiaomi/mimo-v2.6-pro,MiMo-V2.6-Pro,0.435,0.87,0.0505,29.9,true,China,3919413531556,1048576,AAII v5.0.2: MiMo-V2.6-Pro. https://artificialanalysis.ai/models/mimo-v2-6-pro,live,ranked,observed,false,xiaomi/mimo-v2.6-pro,,30
-tencent/hy4-preview,Hy4 Preview,0.834,2.501,0.1034,,true,China,3810312024588,1048576,,live,ranked,observed,false,tencent/hy4-preview,,30
-google/gemini-4-argon,Gemini 4 Argon,4,20,0.56,50.5,false,USA,3585711414551,1048576,AAII v5.0.2: Gemini 4 Argon (High). https://artificialanalysis.ai/models/gemini-4-argon,live,ranked,observed,true,google/gemini-4-argon,,30
-deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,0.111,4.3,0.0455,23.1,true,China,3236672394615,1048576,AAII v5.0.2: DeepSeek V4 Pro 0813 (Max). https://artificialanalysis.ai/models/deepseek-v4-pro,live,ranked,observed,false,deepseek/deepseek-v4-pro-0813,,30
-qwen/qwen3.8-27b,Qwen3.8 27B,0.01,0.02,0.0012,20.1,true,China,3148786684052,1024000,AAII v5.0.2: Qwen3.8 27B (Xhigh). https://artificialanalysis.ai/models/qwen3-8-27b Price is an instructor override.,override,ranked,observed,true,qwen/qwen3.8-27b,,30
-anthropic/claude-fable-5.2,Claude Fable 5.2,8,40,1.12,64.8,false,USA,2933942453548,1000000,"AAII v5.0.2: Claude Fable 5.2 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-fable-5-2",live,benchmark_cohort,observed,false,anthropic/claude-fable-5.2,,23
-meta/muse-ember,Muse Ember,0.1,0.5,0.014,36.1,false,USA,2899453802346,1048576,AAII v5.0.2: Muse Ember (Max). https://artificialanalysis.ai/models/muse-ember,live,benchmark_cohort,observed,false,meta/muse-ember,,23
-google/gemini-3-flash-preview,Gemini 3 Flash Preview,0.5,3,0.074,,false,USA,2779004528960,1048576,,live,ranked,observed,false,google/gemini-3-flash-preview,,30
-openai/gpt-6.2-sol,GPT-6.2 Sol,2,10,0.28,57.3,false,USA,2762326471314,1050000,AAII v5.0.2: GPT-6.2 Sol (Max). https://artificialanalysis.ai/models/gpt-6-2-sol,live,benchmark_cohort,observed,false,openai/gpt-6.2-sol,,15
-deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,0.888188,1.5082,0.1009,,true,China,2569990705566,1048576,,live,ranked,observed,false,deepseek/deepseek-v4-pro,,30
-openai/gpt-6-luna-pro,GPT-6 Luna Pro,0.1,0.5,0.014,,false,USA,2534947916570,1050000,,live,ranked,observed,false,openai/gpt-6-luna-pro,,30
-minimax/minimax-m3,MiniMax M3,0.3,1.2,0.0396,19.0,true,China,2480863511580,1048576,AAII v5.0.2: MiniMax-M3. https://artificialanalysis.ai/models/minimax-m3,live,ranked,observed,false,minimax/minimax-m3,,30
-google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,0.09,0.3,0.0114,4.0,true,USA,2471838170597,262144,AAII v5.0.2: Gemma 4 26B A4B (Reasoning). https://artificialanalysis.ai/models/gemma-4-26b-a4b,live,ranked,observed,false,google/gemma-4-26b-a4b-it,,30
-google/gemma-4-31b-it,Gemma 4 31B,0.2,0.4,0.0232,4.4,true,USA,2301557907814,262144,AAII v5.0.2: Gemma 4 31B (Reasoning). https://artificialanalysis.ai/models/gemma-4-31b,live,ranked,observed,false,google/gemma-4-31b-it,,30
-google/gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,0.25,1.5,0.037,6.2,false,USA,2246189652911,1048576,AAII v5.0.2: Gemini 3.1 Flash-Lite. https://artificialanalysis.ai/models/gemini-3-1-flash-lite,live,ranked,observed,false,google/gemini-3.1-flash-lite,,30
-nvidia/nemotron-3.5-super-vl,Nemotron 3.5 Super VL,0.15,0.47,0.0188,13.6,true,USA,2160130613308,1048576,AAII v5.0.2: Nemotron 3.5 Super VL. https://artificialanalysis.ai/models/nemotron-3-5-super-vl,live,benchmark_cohort,observed,false,nvidia/nemotron-3.5-super-vl,,30
-anthropic/claude-sonnet-5,Claude Sonnet 5,2,10,0.28,,false,USA,1964143080869,1000000,,live,ranked,observed,false,anthropic/claude-sonnet-5,,30
-qwen/qwen4-max,Qwen4 Max,1.425,4.275,0.1767,42.8,false,China,1800692687082,1000000,AAII v5.0.2: Qwen4 Max. https://artificialanalysis.ai/models/qwen4-max,live,benchmark_cohort,observed,false,qwen/qwen4-max,,16
-openai/gpt-oss-120b,gpt-oss-120b,0.03,0.187,0.0045,3.8,true,USA,1735366841756,131072,AAII v5.0.2: gpt-oss-120b (High). https://artificialanalysis.ai/models/gpt-oss-120b,live,ranked,observed,false,openai/gpt-oss-120b,,30
-thinkingmachines/inkling-2-small,Inkling 2 Small,0.15,0.5,0.019,30.7,true,,1726935980099,1048576,AAII v5.0.2: Inkling 2 Small. https://artificialanalysis.ai/models/inkling-2-small,live,benchmark_cohort,observed,false,thinkingmachines/inkling-2-small,,23
-qwen/qwen3.7-flash,Qwen3.7 Flash,0.03,0.13,0.004,,false,China,1713192128025,1000000,,live,ranked,observed,false,qwen/qwen3.7-flash,,30
-mistralai/mistral-nemo,Mistral Nemo,0.029,0.03,0.0031,,true,France,1627310135103,131072,,live,ranked,observed,false,mistralai/mistral-nemo,,30
-upstage/solar-pro4,Solar Pro 4,0.15,0.6,0.0198,14.2,false,South Korea,1544607615973,524288,AAII v5.0.2: Solar Pro 4. https://artificialanalysis.ai/models/solar-pro-4,live,ranked,observed,false,upstage/solar-pro4,,30
-x-ai/grok-4.7,Grok 4.7,2,6,0.248,35.4,false,USA,1508512019180,500000,AAII v5.0.2: Grok 4.7 (Xhigh). https://artificialanalysis.ai/models/grok-4-7,live,ranked,observed,true,x-ai/grok-4.7,,30
-qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,0.1,0.89,0.0171,,true,China,1455907392887,262144,,live,ranked,observed,false,qwen/qwen3.6-35b-a3b,,30
-google/gemini-4-hydrogen,Gemini 4 Hydrogen,1.5,7.5,0.21,54.1,false,USA,1370772935710,1048576,AAII v5.0.2: Gemini 4 Hydrogen (Xhigh). https://artificialanalysis.ai/models/gemini-4-hydrogen,live,benchmark_cohort,observed,false,google/gemini-4-hydrogen,,20
-google/gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,0.1,0.4,0.0132,,false,USA,1272953375493,1048576,,live,ranked,observed,false,google/gemini-2.5-flash-lite,,30
-google/gemini-3.7-flash,Gemini 3.7 Flash,0.75,3.75,0.105,,false,USA,1268918835703,1048576,,live,ranked,observed,false,google/gemini-3.7-flash,,30
-deepseek/deepseek-v3.2,DeepSeek V3.2,0.26,0.38,0.029,,true,China,1268214037674,163840,,live,ranked,observed,false,deepseek/deepseek-v3.2,,30
-google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,0.3,2.5,0.05,11.7,false,USA,1149676047111,1048576,AAII v5.0.2: Gemini 3.5 Flash-Lite. https://artificialanalysis.ai/models/gemini-3-5-flash-lite,live,ranked,observed,false,google/gemini-3.5-flash-lite,,30
-openai/gpt-6-astra,GPT-6 Astra,10,50,1.4,56.9,false,USA,1149228257424,1050000,AAII v5.0.2: GPT-6 Astra (Max). https://artificialanalysis.ai/models/gpt-6-astra,live,ranked,observed,true,openai/gpt-6-astra,,30
-openai/gpt-6.2-astra,GPT-6.2 Astra,8,40,1.12,62.2,false,USA,1103347618792,1050000,AAII v5.0.2: GPT-6.2 Astra (Max). https://artificialanalysis.ai/models/gpt-6-2-astra,live,benchmark_cohort,observed,false,openai/gpt-6.2-astra,,15
-openai/gpt-6-sol,GPT-6 Sol,2,10,0.28,44.1,false,USA,985873034119,1050000,AAII v5.0.2: GPT-6 Sol (Max). https://artificialanalysis.ai/models/gpt-6-sol,live,ranked,observed,false,openai/gpt-6-sol,,30
-thinkingmachines/inkling-2-mini,Inkling 2 Mini,0.06,0.24,0.0079,20.1,true,,848151205583,1048576,AAII v5.0.2: Inkling 2 Mini. https://artificialanalysis.ai/models/inkling-2-mini,live,benchmark_cohort,observed,false,thinkingmachines/inkling-2-mini,,11
-anthropic/claude-sonnet-4.6,Claude Sonnet 4.6,3,15,0.42,,false,USA,827972517542,1000000,,live,ranked,observed,false,anthropic/claude-sonnet-4.6,,30
-openai/gpt-4o-mini,GPT-4o-mini,0.15,0.6,0.0198,,false,USA,827121352523,128000,,live,ranked,observed,false,openai/gpt-4o-mini,,30
-openai/gpt-5.6-sol,GPT-5.6 Sol,5,30,0.74,,false,USA,806580852786,1050000,,live,ranked,observed,false,openai/gpt-5.6-sol,,30
-anthropic/claude-opus-5,Claude Opus 5,5,25,0.7,44.2,false,USA,780089081305,1000000,AAII v5.0.2: Claude Opus 5 (Max). https://artificialanalysis.ai/models/claude-opus-5,live,ranked,observed,false,anthropic/claude-opus-5,,30
-openai/gpt-oss-20b,gpt-oss-20b,0.17,0.36,0.0199,,true,USA,682198280378,131072,,live,ranked,observed,false,openai/gpt-oss-20b,,30
-anthropic/claude-haiku-4.5,Claude Haiku 4.5,1,5,0.14,7.4,false,USA,607247665916,200000,AAII v5.0.2: Claude 4.5 Haiku (Reasoning). https://artificialanalysis.ai/models/claude-4-5-haiku,live,ranked,observed,false,anthropic/claude-haiku-4.5,,30
-anthropic/claude-fable-5.1,Claude Fable 5.1,10,50,1.4,50.0,false,USA,604242276902,1000000,"AAII v5.0.2: Claude Fable 5.1 (Xhigh, Default Fallback). https://artificialanalysis.ai/models/claude-fable-5-1",live,ranked,observed,false,anthropic/claude-fable-5.1,,30
-anthropic/claude-opus-4.8,Claude Opus 4.8,5,25,0.7,,false,USA,599280110833,1000000,,live,ranked,observed,false,anthropic/claude-opus-4.8,,30
-qwen/qwen3.8-max-0902,Qwen3.8 Max,2,6,0.248,33.7,false,China,578861882275,1000000,AAII v5.0.2: Qwen3.8 Max (0902). https://artificialanalysis.ai/models/qwen3-8-max,live,ranked,observed,true,qwen/qwen3.8-max-0902,,30
-mistralai/mistral-large-4-0,Mistral Large 4,0.7,2.1,0.0868,26.1,true,France,545872292188,1048576,AAII v5.0.2: Mistral Large 4 (High). https://artificialanalysis.ai/models/mistral-large-4,live,ranked,observed,false,mistralai/mistral-large-4-0,,30
-openai/gpt-5.6-terra,GPT-5.6 Terra,2,12,0.296,32.2,false,USA,533932507209,1050000,AAII v5.0.2: GPT-5.6 Terra (Max). https://artificialanalysis.ai/models/gpt-5-6-terra,live,ranked,observed,false,openai/gpt-5.6-terra,,30
-meta/muse-wonder,Muse Wonder,4,20,0.56,43.7,false,USA,484861906554,1048576,AAII v5.0.2: Muse Wonder (Max). https://artificialanalysis.ai/models/muse-wonder,live,ranked,observed,false,meta/muse-wonder,,30
-z-ai/glm-5.3-flashx,GLM 5.3 FlashX,0.37,1.25,0.047,,false,China,451262422144,1048576,,live,ranked,observed,false,z-ai/glm-5.3-flashx,,30
-moonshotai/kimi-k2.6,Kimi K2.6,0.65,3.41,0.0923,,true,China,408028949314,262144,,live,ranked,observed,false,moonshotai/kimi-k2.6,,30
-openai/gpt-5-mini-2025-08-07,GPT-5 Mini,0.25,2,0.041,,false,USA,387417703007,400000,,live,ranked,observed,false,openai/gpt-5-mini,,30
-google/gemini-3.1-flash-lite-preview,Gemini 3.1 Flash Lite Preview,0.25,1.5,0.037,,false,USA,384378291490,1048576,,live,ranked,observed,false,google/gemini-3.1-flash-lite-preview,,30
-google/gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,2,12,0.296,,false,USA,380895466502,1048576,,live,ranked,observed,false,google/gemini-3.1-pro-preview,,30
-anthropic/claude-opus-4.6,Claude Opus 4.6,5,25,0.7,,false,USA,380594138060,1000000,,live,ranked,observed,false,anthropic/claude-opus-4.6,,30
-meta/muse-spark-1.3,Muse Spark 1.3,1.25,4.25,0.159,36.6,false,USA,378222544691,1048576,AAII v5.0.2: Muse Spark 1.3 (Max). https://artificialanalysis.ai/models/muse-spark-1-3,live,ranked,observed,false,meta/muse-spark-1.3,,30
-openai/gpt-4.1-mini-2025-04-14,GPT-4.1 Mini,0.4,1.6,0.0528,,false,USA,361319479832,1047576,,live,ranked,observed,false,openai/gpt-4.1-mini,,30
-meta/muse-spark-open,Muse Spark Open,1.25,4.25,0.159,24.9,true,USA,352499775637,1048576,AAII v5.0.2: Muse Spark Open (Xhigh). https://artificialanalysis.ai/models/muse-spark-open,live,retained,observed,false,meta/muse-spark-open,,30
-qwen/qwen3.5-9b,Qwen3.5-9B,0.085,0.125,0.0095,,true,China,324840864212,262144,,live,ranked,observed,false,qwen/qwen3.5-9b,,30
-x-ai/grok-4.5,Grok 4.5,2,6,0.248,,false,USA,319453327300,500000,,live,ranked,observed,true,x-ai/grok-4.5,,30
-openai/gpt-5.4-mini,GPT-5.4 Mini,0.75,4.5,0.111,,false,USA,315867834360,400000,,live,ranked,observed,false,openai/gpt-5.4-mini,,30
-google/gemini-3.6-flash,Gemini 3.6 Flash,0.75,3.75,0.105,,false,USA,315030018312,1048576,,live,ranked,observed,false,google/gemini-3.6-flash,,30
-openai/gpt-5.4-nano,GPT-5.4 Nano,0.2,1.25,0.03,,false,USA,308888490896,400000,,live,ranked,observed,false,openai/gpt-5.4-nano,,30
-reflection/beam-1.0-501b-a23b,Beam 1.0,0.25,1,0.033,17.7,true,USA,295518495837,1048576,AAII v5.0.2: Beam 1.0. https://artificialanalysis.ai/models/reflection-beam,live,benchmark_cohort,observed,false,reflection/beam-1.0-501b-a23b,,30
-inclusionai/ling-3.1-flash,Ling 3.1 Flash,0.075,0.225,0.0093,,true,China,264990524303,1048576,,live,ranked,observed,false,inclusionai/ling-3.1-flash,,30
-deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,0.2156,0.6468,0.0267,,true,China,260284937125,1048576,,live,ranked,observed,false,deepseek/deepseek-v4-flash-vision-exp,,30
-anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,3,15,0.42,,false,USA,256906858386,1000000,,live,ranked,observed,false,anthropic/claude-sonnet-4.5,,30
-stepfun/step-3.7-flash,Step 3.7 Flash,0.2,1.15,0.0292,,true,China,253388285402,256000,,live,ranked,observed,false,stepfun/step-3.7-flash,,30
-google/gemini-3.5-flash,Gemini 3.5 Flash,1.5,9,0.222,,false,USA,249645570380,1048576,,live,ranked,observed,false,google/gemini-3.5-flash,,30
-openai/gpt-5.6-luna-pro,GPT-5.6 Luna Pro,0.2,1.2,0.0296,,false,USA,241827268129,1050000,,live,ranked,observed,false,openai/gpt-5.6-luna-pro,,30
-qwen/qwen3.7-plus,Qwen3.7 Plus,0.32,1.28,0.0422,,false,China,238408244693,1000000,,live,ranked,observed,false,qwen/qwen3.7-plus,,30
-moonshotai/kimi-k2.7-code,Kimi K2.7 Code,0.63,3.5,0.091,,true,China,232693827718,262144,,live,ranked,observed,false,moonshotai/kimi-k2.7-code,,30
-openai/gpt-5-nano-2025-08-07,GPT-5 Nano,0.05,0.4,0.0082,,false,USA,225853883859,400000,,live,ranked,observed,false,openai/gpt-5-nano,,30
-x-ai/grok-4.6,Grok 4.6,2,6,0.248,31.0,false,USA,224494170351,500000,AAII v5.0.2: Grok 4.6 (Xhigh). https://artificialanalysis.ai/models/grok-4-6,live,ranked,observed,true,x-ai/grok-4.6,,30
-deepseek/deepseek-chat-v3.1,DeepSeek V3.1,0.25,0.95,0.0326,,true,China,223419068802,163840,,live,ranked,observed,false,deepseek/deepseek-chat-v3.1,,30
-qwen/qwen3-235b-a22b-07-25,Qwen3 235B A22B Instruct 2507,0.14,0.8,0.0204,,true,China,221920340297,262144,,live,ranked,observed,false,qwen/qwen3-235b-a22b-2507,,30
-nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,0.5,2.15,0.0672,11.8,true,USA,195548614106,262144,AAII v5.0.2: Nemotron 3 Ultra 550B A55B (Reasoning). https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b,live,ranked,observed,false,nvidia/nemotron-3-ultra-550b-a55b,,30
-openai/gpt-5.4,GPT-5.4,2.5,15,0.37,,false,USA,188380516875,1050000,,live,ranked,observed,false,openai/gpt-5.4,,30
-x-ai/grok-4.3,Grok 4.3,1.25,2.5,0.145,,false,USA,178992916222,1000000,,live,ranked,observed,false,x-ai/grok-4.3,,30
-openai/gpt-4.1-2025-04-14,GPT-4.1,2,8,0.264,,false,USA,168586595902,1047576,,live,ranked,observed,false,openai/gpt-4.1,,30
-z-ai/glm-5,GLM 5,1,3.2,0.1256,,true,China,162429896750,204800,,live,ranked,observed,false,z-ai/glm-5,,30
-qwen/qwen3.5-flash-02-23,Qwen3.5-Flash,0.065,0.26,0.0086,,false,China,158433118973,1000000,,live,ranked,observed,false,qwen/qwen3.5-flash-02-23,,30
-qwen/qwen3.5-35b-a3b,Qwen3.5-35B-A3B,0.14,1,0.022,,true,China,156158186196,262144,,live,ranked,observed,false,qwen/qwen3.5-35b-a3b,,30
-z-ai/glm-4.7,GLM 4.7,0.4,1.75,0.054,,true,China,155266591859,204800,,live,ranked,observed,false,z-ai/glm-4.7,,30
-meta-llama/llama-3.1-8b-instruct,Llama 3.1 8B Instruct,0.05,0.08,0.0056,,true,USA,140350783506,131072,,live,ranked,observed,false,meta-llama/llama-3.1-8b-instruct,,30
-nvidia/nemotron-3.5-lightning,Nemotron 3.5 Lightning,0.05,0.16,0.0063,5.5,true,USA,137326556689,1048576,AAII v5.0.2: Nemotron 3.5 Lightning. https://artificialanalysis.ai/models/nemotron-3-5-lightning,live,ranked,observed,false,nvidia/nemotron-3.5-lightning,,30
-openai/gpt-5.5,GPT-5.5,5,30,0.74,,false,USA,137312326711,1050000,,live,ranked,observed,false,openai/gpt-5.5,,30
-openai/gpt-5.1,GPT-5.1,1.25,10,0.205,,false,USA,130622263089,400000,,live,ranked,observed,false,openai/gpt-5.1,,30
-qwen/qwen3.5-397b-a17b,Qwen3.5 397B A17B,0.5,3.6,0.0788,,true,China,128173495122,262144,,live,ranked,observed,false,qwen/qwen3.5-397b-a17b,,30
-qwen/qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,2,6,0.248,,true,China,128067175349,1000000,,live,retained,observed,false,qwen/qwen3.8-2.4t-a95b,,30
-qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B Instruct,0.21,1.9,0.0362,,true,China,127219892527,262144,,live,ranked,observed,false,qwen/qwen3-vl-235b-a22b-instruct,,30
-meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B Instruct,0.59,0.79,0.0653,,true,USA,120914256368,131072,,live,ranked,observed,false,meta-llama/llama-3.3-70b-instruct,,30
-qwen/qwen3-coder-next-2025-02-03,Qwen3 Coder Next,0.12,0.8,0.0184,,true,China,120087507580,262144,,live,ranked,observed,false,qwen/qwen3-coder-next,,30
-mistralai/mistral-small-3.2-24b-instruct-2506,Mistral Small 3.2 24B,0.075,0.2,0.0091,,true,France,109510907639,256000,,live,ranked,observed,false,mistralai/mistral-small-3.2-24b-instruct,,30
-openai/gpt-5.2,GPT-5.2,1.75,14,0.287,,false,USA,109175525612,400000,,live,ranked,observed,false,openai/gpt-5.2,,30
-meta/muse-spark-1.2-contributor,Muse Spark 1.2 Contributor,0.1,0.2,0.0116,,false,,107870630006,1048576,,live,ranked,observed,false,meta/muse-spark-1.2-contributor,,30
-meta/muse-glimmer-30b,Muse Glimmer 30B,0.25,1.1,0.0338,6.3,true,USA,102985777465,131072,AAII v5.0.2: Muse Glimmer (High). https://artificialanalysis.ai/models/muse-glimmer,live,benchmark_cohort,observed,false,meta/muse-glimmer-30b,,30
-qwen/qwen3-30b-a3b-instruct-2507,Qwen3 30B A3B Instruct 2507,0.1,0.3,0.0124,,true,China,102717001710,262144,,live,ranked,observed,false,qwen/qwen3-30b-a3b-instruct-2507,,30
-moonshotai/kimi-k2.5-0127,Kimi K2.5,0.6,3,0.084,,true,China,101353897772,262144,,live,ranked,observed,false,moonshotai/kimi-k2.5,,30
-qwen/qwen3-32b,Qwen3 32B,0.08,0.28,0.0102,,true,China,101005726214,131072,,live,ranked,observed,false,qwen/qwen3-32b,,30
-google/gemma-3-27b-it,Gemma 3 27B,0.08,0.45,0.0116,,true,USA,100549502337,131072,,live,ranked,observed,false,google/gemma-3-27b-it,,30
-x-ai/grok-4.20,Grok 4.20,1.25,2.5,0.145,,false,USA,93833387950,2000000,,live,ranked,observed,false,x-ai/grok-4.20,,30
-anthropic/claude-opus-4.5,Claude Opus 4.5,5,25,0.7,,false,USA,90693847754,200000,,live,ranked,observed,false,anthropic/claude-opus-4.5,,30
-z-ai/glm-5.1,GLM 5.1,1.4,4.4,0.1752,,true,China,89536371399,204800,,live,ranked,observed,false,z-ai/glm-5.1,,30
-anthropic/claude-opus-4.7,Claude Opus 4.7,5,25,0.7,,false,USA,86395940342,1000000,,live,ranked,observed,false,anthropic/claude-opus-4.7,,30
-anthropic/claude-fable-5,Claude Fable 5,10,50,1.4,,false,USA,85904800454,1000000,,live,ranked,observed,true,anthropic/claude-fable-5,,30
-deepseek/deepseek-chat-v3-0324,DeepSeek V3 0324,0.25,1,0.033,,true,China,84407550973,163840,,live,ranked,observed,false,deepseek/deepseek-chat-v3-0324,,30
-deepseek/deepseek-chat,DeepSeek V3,0.2574,1.0287,0.034,,true,China,81023581268,163840,,live,ranked,observed,false,deepseek/deepseek-chat,,30
-mistralai/mistral-small-2603,Mistral Small 4,0.15,0.6,0.0198,4.3,true,France,73548713833,262144,AAII v5.0.2: Mistral Small 4 (Reasoning). https://artificialanalysis.ai/models/mistral-small-4,live,retained,observed,false,mistralai/mistral-small-2603,,30
-openai/gpt-4.1-nano,GPT-4.1 Nano,0.1,0.4,0.0132,,false,USA,63951955127,1047576,,live,ranked,observed,false,openai/gpt-4.1-nano,,30
-openai/gpt-5.6-sol-pro,GPT-5.6 Sol Pro,5,30,0.74,,false,USA,62065955296,1050000,,live,ranked,observed,false,openai/gpt-5.6-sol-pro,,30
-minimax/minimax-m2.7,MiniMax M2.7,0.6,1.8,0.0744,,true,China,59546306957,196608,,live,ranked,observed,false,minimax/minimax-m2.7,,30
-z-ai/glm-4.6,GLM 4.6,0.5,2,0.066,,true,China,59092358160,202752,,live,ranked,observed,false,z-ai/glm-4.6,,30
-qwen/qwen3.6-27b,Qwen3.6 27B,0.25,2,0.041,,true,China,55729621120,262144,,live,retained,observed,false,qwen/qwen3.6-27b,,30
-thinkingmachines/inkling,Inkling,1,4.05,0.1324,12.5,true,,55288445622,1048576,AAII v5.0.2: Inkling (Xhigh). https://artificialanalysis.ai/models/inkling,live,ranked,observed,false,thinkingmachines/inkling,,30
-deepseek/deepseek-v3.2-exp,DeepSeek V3.2 Exp,0.27,0.41,0.0303,,true,China,52333654298,163840,,live,ranked,observed,false,deepseek/deepseek-v3.2-exp,,30
-nvidia/nemotron-3-super-120b-a12b,Nemotron 3 Super,0.075,0.4,0.0107,,true,USA,51937239145,262144,,live,ranked,observed,false,nvidia/nemotron-3-super-120b-a12b,,30
-meta-llama/llama-4-maverick,Llama 4 Maverick,0.35,1,0.043,,true,USA,49834203247,524288,,live,ranked,observed,false,meta-llama/llama-4-maverick,,30
-deepseek/deepseek-r1-0528,R1 0528,0.5,2.18,0.0674,,true,China,47696087152,163840,,live,ranked,observed,false,deepseek/deepseek-r1-0528,,30
-qwen/qwen3-coder-480b-a35b-07-25,Qwen3 Coder 480B A35B,0.3,1,0.038,,true,China,44842869852,262144,,live,ranked,observed,false,qwen/qwen3-coder,,30
-google/gemma-3-12b-it,Gemma 3 12B,0.05,0.15,0.0062,,true,USA,42652165210,131072,,live,ranked,observed,false,google/gemma-3-12b-it,,30
-openai/gpt-4o,GPT-4o,2.5,10,0.33,,false,USA,41600965881,128000,,live,ranked,observed,false,openai/gpt-4o,,30
-qwen/qwen3.6-flash,Qwen3.6 Flash,0.1875,1.125,0.0278,,false,China,41517109811,1000000,,live,ranked,observed,false,qwen/qwen3.6-flash,,30
-thinkingmachines/inkling-small,Inkling Small,0.45,1.2,0.0546,12.9,true,,41029336445,524288,AAII v5.0.2: Inkling Small. https://artificialanalysis.ai/models/inkling-small,live,retained,observed,false,thinkingmachines/inkling-small,,30
-qwen/qwen3.6-plus-04-02,Qwen3.6 Plus,0.325,1.95,0.0481,,false,China,40126449910,1000000,,live,ranked,observed,false,qwen/qwen3.6-plus,,30
-meta-llama/llama-4-scout,Llama 4 Scout,0.1,0.3,0.0124,,true,USA,38186437584,1310720,,live,ranked,observed,false,meta-llama/llama-4-scout,,30
-z-ai/glm-4.7-flash,GLM 4.7 Flash,0.0605,0.4,0.0092,,true,China,37819786910,131072,,live,ranked,observed,false,z-ai/glm-4.7-flash,,30
-nvidia/nemotron-3-nano-30b-a3b,Nemotron 3 Nano 30B A3B,0.06,0.24,0.0079,,true,USA,36748724190,262144,,live,ranked,observed,false,nvidia/nemotron-3-nano-30b-a3b,,30
-openai/gpt-5.3-codex,GPT-5.3-Codex,1.75,14,0.287,,false,USA,35587352262,400000,,live,ranked,observed,false,openai/gpt-5.3-codex,,30
-qwen/qwen3.7-max,Qwen3.7 Max,1.475,4.425,0.1829,,false,China,33864719822,1000000,,live,ranked,observed,false,qwen/qwen3.7-max,,30
-ibm-granite/granite-4.2-8b,Granite 4.2 8B,0.06,0.15,0.0072,,true,,32947396728,131072,,live,retained,observed,false,ibm-granite/granite-4.2-8b,,30
-openai/gpt-5-2025-08-07,GPT-5,1.25,10,0.205,,false,USA,32923759658,400000,,live,ranked,observed,false,openai/gpt-5,,30
-minimax/minimax-m2.5,MiniMax M2.5,0.3,1.2,0.0396,,true,China,31329116464,65536,,live,ranked,observed,false,minimax/minimax-m2.5,,30
-qwen/qwen3.5-122b-a10b,Qwen3.5-122B-A10B,0.26,2.08,0.0426,,true,China,31188772658,262144,,live,retained,observed,false,qwen/qwen3.5-122b-a10b,,30
-qwen/qwen3-next-80b-a3b-instruct,Qwen3 Next 80B A3B Instruct,0.1,1.1,0.0188,,true,China,28342950343,262144,,live,ranked,observed,false,qwen/qwen3-next-80b-a3b-instruct,,30
-amazon/ergo-1.0,Amazon Ergo,1,3,0.124,38.0,true,USA,26760415067,1048576,AAII v5.0.2: Amazon Ergo. https://artificialanalysis.ai/models/amazon-ergo,live,benchmark_cohort,observed,true,amazon/ergo-1.0,,1
-qwen/qwen3-vl-8b-instruct,Qwen3 VL 8B Instruct,0.25,0.75,0.031,,true,China,26564501618,262144,,live,ranked,observed,false,qwen/qwen3-vl-8b-instruct,,30
-deepseek/deepseek-v3.1-terminus,DeepSeek V3.1 Terminus,0.27,1,0.035,,true,China,20414088286,163840,,live,ranked,observed,false,deepseek/deepseek-v3.1-terminus,,30
-mistralai/mistral-medium-3-5,Mistral Medium 3.5,1.5,7.5,0.21,4.6,true,France,19580501572,262144,AAII v5.0.2: Mistral Medium 3.5. https://artificialanalysis.ai/models/mistral-medium-3-5,live,ranked,observed,false,mistralai/mistral-medium-3-5,,30
-mistralai/ministral-8b-2512,Ministral 3 8B 2512,0.15,0.15,0.0162,,true,France,19221707754,262144,,live,ranked,observed,false,mistralai/ministral-8b-2512,,30
-liquid/lfm-3-1.7b,LFM3-1.7B,0.08,0.2,0.0096,6.0,true,USA,15371170256,262144,AAII v5.0.2: LFM3-1.7B. https://artificialanalysis.ai/models/lfm3-1-7b,live,benchmark_cohort,observed,false,liquid/lfm-3-1.7b,,25
-mistralai/devstral-2512,Devstral 2 2512,0.4,2,0.056,,true,France,14875217785,262144,,live,ranked,observed,false,mistralai/devstral-2512,,30
-mistralai/ministral-14b-2512,Ministral 3 14B 2512,0.2,0.2,0.0216,,true,France,13923415822,262144,,live,ranked,observed,false,mistralai/ministral-14b-2512,,30
-bytedance-seed/seed-2.0-mini,Seed-2.0-Mini,0.1,0.4,0.0132,,false,,13863372983,262144,,live,ranked,observed,false,bytedance-seed/seed-2.0-mini,,30
-z-ai/glm-4.5-air,GLM 4.5 Air,0.2,1.1,0.0288,,true,China,13492815463,131072,,live,ranked,observed,false,z-ai/glm-4.5-air,,30
-z-ai/glm-5-turbo,GLM 5 Turbo,1.2,4,0.152,,false,China,13039154096,202752,,live,ranked,observed,false,z-ai/glm-5-turbo,,30
-qwen/qwen3-30b-a3b,Qwen3 30B A3B,0.12,0.5,0.016,,true,China,12837943263,40960,,live,ranked,observed,false,qwen/qwen3-30b-a3b,,30
-mistralai/mistral-large-2512,Mistral Large 3 2512,0.5,1.5,0.062,,false,France,12629341813,262144,,live,ranked,observed,false,mistralai/mistral-large-2512,,30
-moonshotai/kimi-k2-0905,Kimi K2 0905,0.6,2.5,0.08,,true,China,10947548554,262144,,live,ranked,observed,false,moonshotai/kimi-k2-0905,,29
-qwen/qwen3.5-plus-02-15,Qwen3.5 Plus 2026-02-15,0.26,1.56,0.0385,,false,China,10947347094,1000000,,live,ranked,observed,false,qwen/qwen3.5-plus-02-15,,30
-stepfun/step-5,Step 5,1,2.7,0.1216,40.4,false,China,9422674470,1000000,AAII v5.0.2: Step 5. https://artificialanalysis.ai/models/step-5,live,benchmark_cohort,observed,false,stepfun/step-5,,2
-cohere/command-a-plus,Command A+,0.3,1.5,0.042,6.2,true,,6309806074,192000,AAII v5.0.2: Command A+. https://artificialanalysis.ai/models/command-a-plus,live,benchmark_cohort,observed,false,cohere/command-a-plus,,30
-z-ai/glm-5v-turbo,GLM 5V Turbo,1.2,4,0.152,,false,China,5077103434,202752,,live,ranked,observed,false,z-ai/glm-5v-turbo,,30
-meta-llama/llama-3.1-70b-instruct,Llama 3.1 70B Instruct,0.72,0.72,0.0778,,true,USA,4287549697,131072,,live,ranked,observed,false,meta-llama/llama-3.1-70b-instruct,,30
-mistralai/codestral-2508,Codestral 2508,0.3,0.9,0.0372,,false,France,3558266732,256000,,live,ranked,observed,false,mistralai/codestral-2508,,30
-kt/midm-k-3.0-pro,Mi:dm K 3.0 Pro,0.2,0.8,0.0264,10.6,false,South Korea,2880085997,261795,AAII v5.0.2: Mi:dm K 3.0 Pro. https://artificialanalysis.ai/models/midm-k-3-0-pro,live,benchmark_cohort,observed,false,kt/midm-k-3.0-pro,,22
-openai/gpt-5.2-codex,GPT-5.2-Codex,1.75,14,0.287,,false,USA,2029190729,400000,,live,ranked,observed,false,openai/gpt-5.2-codex,,30
-google/gemini-3.1-pro-preview-customtools,Gemini 3.1 Pro Preview Custom Tools,2,12,0.296,,false,USA,1795261548,1048576,,live,ranked,observed,false,google/gemini-3.1-pro-preview-customtools,,30
-cohere/command-a,Command A,2.5,10,0.33,,true,,298756232,256000,,live,retained,observed,false,cohere/command-a,,30
-inclusionai/ling-3.2-air,Ling-3.2-air,0.5,1,0.058,23.4,true,China,121080235,262144,AAII v5.0.2: Ling-3.2-air. https://artificialanalysis.ai/models/ling-3-2-air,live,benchmark_cohort,observed,false,inclusionai/ling-3.2-air,,2
-xiaomi/mimo-v2.5,MiMo-V2.5,0.4,2,0.056,,true,China,0,1050000,,stale,ranked,not_observed,false,,,
-tencent/hy3-preview,Hy3 Preview,0.18,0.6,0.0228,,true,China,0,262144,,stale,ranked,not_observed,false,,,
-google/gemini-2.5-flash,Gemini 2.5 Flash,0.3,2.5,0.05,,false,USA,0,1048576,,stale,ranked,not_observed,false,,,
-poolside/laguna-s-2.1,Laguna S 2.1,0.09,0.18,0.0104,,true,USA,0,1048576,,stale,ranked,not_observed,false,,,
-stepfun/step-3.5-flash,Step 3.5 Flash,0.1,0.3,0.0124,,true,China,0,262144,,stale,ranked,not_observed,false,,,
-xiaomi/mimo-v2.5-pro,MiMo V2.5 Pro,0.48,1.8,0.0624,,true,China,0,1050000,,stale,ranked,not_observed,false,,,
-minimax/minimax-m2.1,MiniMax M2.1,0.3,1.2,0.0396,,true,China,0,204800,,stale,ranked,not_observed,false,,,
-google/gemini-2.5-pro,Gemini 2.5 Pro,1.25,10,0.205,,false,USA,0,1048576,,stale,ranked,not_observed,false,,,
-nex-agi/nex-n2.5-pro,Nex-N2.5-Pro,0.075,0.25,0.0095,,true,,0,262144,,stale,ranked,not_observed,false,,,
-poolside/laguna-xs-2.1,Laguna XS 2.1,0.06,0.12,0.007,,true,USA,0,262144,,stale,ranked,not_observed,false,,,
-moonshotai/kimi-k2-thinking,Kimi K2 Thinking,0.6,2.5,0.08,,true,China,0,262144,,stale,ranked,not_observed,false,,,
-minimax/minimax-m2,MiniMax M2,0.255,1.02,0.0337,,true,China,0,204800,,stale,ranked,not_observed,false,,,
-qwen/qwen3-next-80b-a3b-thinking,Qwen3 Next 80B A3B Thinking,0.15,1.2,0.0246,,true,China,0,262144,,stale,ranked,not_observed,false,,,
-qwen/qwen3-235b-a22b-thinking-2507,Qwen3 235B A22B Thinking 2507,0.45,3.5,0.073,,true,China,0,128000,,stale,ranked,not_observed,false,,,
-arcee-ai/trinity-large-thinking,Trinity Large Thinking,0.25,0.8,0.0314,,true,,0,262144,,stale,retained,not_observed,false,,,
-meituan/longcat-2.0,LongCat 2.0,0.3,1.2,0.0396,,true,,0,1048756,,stale,retained,not_observed,false,,,
-inception/mercury-2.5,Mercury 2.5,0.04,0.15,0.0052,,false,,0,260000,,stale,retained,not_observed,false,,,
-deepseek/deepseek-r1,R1,0.7,2.5,0.09,,true,China,0,64000,,stale,retained,not_observed,false,,,
-openai/o3-mini-high,o3 Mini High,1.1,4.4,0.1452,,false,USA,0,200000,,stale,retained,not_observed,false,,,
-mistralai/mistral-medium-3.1,Mistral Medium 3.1,0.4,2,0.056,,false,France,0,131072,,stale,retained,not_observed,false,,,
-upstage/solar-pro-3,Solar Pro 3,0.15,0.6,0.0198,,false,South Korea,0,131072,,stale,retained,not_observed,false,,,
+canonical_id,display_name,price_per_m_input,price_per_m_output,price_per_task_100k_in_8k_out,aaii,progress_index_v1,open_weights,country,avg_monthly_tokens,context_length,notes,price_status,inclusion,volume_status,pinned,openrouter_id,volume_rank,observed_days
+deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,0.02,0.2,0.0036,32.4,321.2,true,China,314786321027925,1048576,Progress Index v1: DeepSeek V4.1 Flash 1017 (Max). https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017,live,benchmark_cohort,observed,false,deepseek/deepseek-v4.1-flash-1017,,30
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,0.051,0.567,0.0096,,318.2,true,China,66326981038835,1048576,Progress Index v1: DeepSeek V4.1 Flash (Max). https://artificialanalysis.ai/models/deepseek-v4-1-flash,live,ranked,observed,false,deepseek/deepseek-v4.1-flash,,30
+z-ai/glm-5.3-flash,GLM 5.3 Flash,0.15,0.5,0.019,27.7,314.5,true,China,52667579896625,1048576,Progress Index v1: GLM-5.3-Flash (Max). https://artificialanalysis.ai/models/glm-5-3-flash,live,ranked,observed,true,z-ai/glm-5.3-flash,,30
+tencent/hy4,Tencent Hy4,0.417,1.2505,0.0517,34.6,325.7,true,China,38623927147449,1048576,Progress Index v1: Tencent Hy4. https://artificialanalysis.ai/models/tencent-hy4,live,benchmark_cohort,observed,false,tencent/hy4,,28
+openai/gpt-6-luna,GPT-6 Luna,0.1,0.5,0.014,27.9,315.9,false,USA,33004571200540,1050000,Progress Index v1: GPT-6 Luna (Max). https://artificialanalysis.ai/models/gpt-6-luna,live,ranked,observed,false,openai/gpt-6-luna,,30
+anthropic/claude-opus-5.5,Claude Opus 5.5,4,20,0.56,59.1,354.2,false,USA,29902584209015,1000000,"Progress Index v1: Claude Opus 5.5 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-opus-5-5",live,ranked,observed,true,anthropic/claude-opus-5.5,,30
+minimax/minimax-m3.1-flash,MiniMax-M3.1-Flash,0.15,0.6,0.0198,29.1,316.6,true,China,19002809089063,1048576,Progress Index v1: MiniMax-M3.1-Flash. https://artificialanalysis.ai/models/minimax-m3-1-flash,live,benchmark_cohort,observed,false,minimax/minimax-m3.1-flash,,30
+stepfun/step-5-preview,Step 5 Preview,1,2.7,0.1216,28.5,316.1,true,China,18320543667208,262144,Progress Index v1: Step 5 Preview. https://artificialanalysis.ai/models/step-5-preview,live,ranked,observed,false,stepfun/step-5-preview,,30
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,0.253,8.8,0.0957,46.6,337.3,true,China,17720465934350,1048576,Progress Index v1: Kimi K3.1 Pro. https://artificialanalysis.ai/models/kimi-k3-1-pro,live,benchmark_cohort,observed,false,moonshotai/kimi-k3.1-pro,,30
+z-ai/glm-5.3,GLM 5.3,0.0699,1.4,0.0182,31.6,319.9,true,China,16579984444451,1048576,Progress Index v1: GLM-5.3 (Max). https://artificialanalysis.ai/models/glm-5-3,live,ranked,observed,true,z-ai/glm-5.3,,30
+xiaomi/mimo-v2.6-flash,MiMo-V2.6-Flash,0.14,0.28,0.0162,26.8,308.0,true,China,13758094798309,1048576,Progress Index v1: MiMo-V2.6-Flash. https://artificialanalysis.ai/models/mimo-v2-6-flash,live,ranked,observed,false,xiaomi/mimo-v2.6-flash,,30
+meta/muse-spark-1.3-contributor,Muse Spark 1.3 Contributor,0.1,0.2,0.0116,,,false,,13348340835773,1048576,,live,ranked,observed,false,meta/muse-spark-1.3-contributor,,30
+openai/gpt-6.1-sol,GPT-6.1 Sol,2,10,0.28,54.7,350.4,false,USA,12863568649107,1050000,Progress Index v1: GPT-6.1 Sol (Max). https://artificialanalysis.ai/models/gpt-6-1-sol,live,ranked,observed,true,openai/gpt-6.1-sol,,30
+deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,0.0456,0.27,0.0067,,308.0,true,China,12626086204679,1048576,Progress Index v1: DeepSeek V4 Flash 0731 (Max). https://artificialanalysis.ai/models/deepseek-v4-flash,live,ranked,observed,false,deepseek/deepseek-v4-flash-0731,,30
+anthropic/claude-haiku-5.5,Claude Haiku 5.5,0.1,0.5,0.014,36.5,326.1,false,USA,12401551464248,1000000,Progress Index v1: Claude Haiku 5.5 (Max). https://artificialanalysis.ai/models/claude-haiku-5-5,live,ranked,observed,false,anthropic/claude-haiku-5.5,,30
+anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,2,10,0.28,54.7,351.0,false,USA,11317744800831,1000000,"Progress Index v1: Claude Sonnet 5.5 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-sonnet-5-5",live,ranked,observed,true,anthropic/claude-sonnet-5.5,,30
+deepseek/deepseek-v4-flash,DeepSeek V4 Flash 0423,0.12,0.17,0.0134,,283.5,true,China,8820389711209,1048576,Progress Index v1: DeepSeek V4 Flash 0420 (Max). https://artificialanalysis.ai/models/deepseek-v4-flash-0420,live,ranked,observed,false,deepseek/deepseek-v4-flash,,30
+openai/gpt-5.6-luna,GPT-5.6 Luna,0.2,1.2,0.0296,23.8,310.9,false,USA,7507694639592,1050000,Progress Index v1: GPT-5.6 Luna (Max). https://artificialanalysis.ai/models/gpt-5-6-luna,live,ranked,observed,false,openai/gpt-5.6-luna,,30
+google/gemini-3.8-flash,Gemini 3.8 Flash,0.825,4.125,0.1155,30.7,321.3,false,USA,6953015842606,1048576,Progress Index v1: Gemini 3.8 Flash (High). https://artificialanalysis.ai/models/gemini-3-8-flash,live,ranked,observed,false,google/gemini-3.8-flash,,30
+moonshotai/kimi-k3,Kimi K3,0.192,16,0.1472,17.4,319.8,true,China,5069708808664,1048576,Progress Index v1: Kimi K3 (Max). https://artificialanalysis.ai/models/kimi-k3,live,ranked,observed,true,moonshotai/kimi-k3,,30
+google/gemini-4-neon,Gemini 4 Neon,3,15,0.42,61.5,360.6,false,USA,4666833316129,1048576,Progress Index v1: Gemini 4 Neon (Xhigh). https://artificialanalysis.ai/models/gemini-4-neon,live,benchmark_cohort,observed,false,google/gemini-4-neon,,14
+tencent/hy3,Hy3,0.132,0.528,0.0174,,283.8,true,China,4586498694437,262144,Progress Index v1: Hy3. https://artificialanalysis.ai/models/hy3,live,ranked,observed,false,tencent/hy3,,30
+openai/gpt-6.1-terra,GPT-6.1 Terra,1,5,0.14,51.4,346.3,false,USA,4472147009603,1050000,Progress Index v1: GPT-6.1 Terra (Max). https://artificialanalysis.ai/models/gpt-6-1-terra,live,benchmark_cohort,observed,false,openai/gpt-6.1-terra,,30
+qwen/qwen3.8-flash,Qwen3.8 Flash,0.15,0.47,0.0188,28.5,313.5,true,China,4461978441842,1000000,Progress Index v1: Qwen3.8-Flash-Next. https://artificialanalysis.ai/models/qwen3-8-flash-next,live,ranked,observed,false,qwen/qwen3.8-flash,,30
+google/gemini-4-carbon,Gemini 4 Carbon,4,20,0.56,60.1,354.7,false,USA,4375773919549,1048576,Progress Index v1: Gemini 4 Carbon (High). https://artificialanalysis.ai/models/gemini-4-carbon,live,benchmark_cohort,observed,false,google/gemini-4-carbon,,22
+z-ai/glm-5.2,GLM 5.2,0.007,5.8,0.0471,,300.6,true,China,4008819924785,1048576,Progress Index v1: GLM-5.2 (Max). https://artificialanalysis.ai/models/glm-5-2,live,ranked,observed,false,z-ai/glm-5.2,,30
+xiaomi/mimo-v2.6-pro,MiMo-V2.6-Pro,0.435,0.87,0.0505,29.9,318.3,true,China,3919413531556,1048576,Progress Index v1: MiMo-V2.6-Pro. https://artificialanalysis.ai/models/mimo-v2-6-pro,live,ranked,observed,false,xiaomi/mimo-v2.6-pro,,30
+tencent/hy4-preview,Hy4 Preview,0.834,2.501,0.1034,,,true,China,3810312024588,1048576,,live,ranked,observed,false,tencent/hy4-preview,,30
+google/gemini-4-argon,Gemini 4 Argon,4,20,0.56,50.5,345.0,false,USA,3585711414551,1048576,Progress Index v1: Gemini 4 Argon (High). https://artificialanalysis.ai/models/gemini-4-argon,live,ranked,observed,true,google/gemini-4-argon,,30
+deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,0.111,4.3,0.0455,23.1,308.9,true,China,3236672394615,1048576,Progress Index v1: DeepSeek V4 Pro 0813 (Max). https://artificialanalysis.ai/models/deepseek-v4-pro,live,ranked,observed,false,deepseek/deepseek-v4-pro-0813,,30
+qwen/qwen3.8-27b,Qwen3.8 27B,0.01,0.02,0.0012,20.1,298.3,true,China,3148786684052,1024000,Progress Index v1: Qwen3.8 27B (Xhigh). https://artificialanalysis.ai/models/qwen3-8-27b Price is an instructor override.,override,ranked,observed,true,qwen/qwen3.8-27b,,30
+anthropic/claude-fable-5.2,Claude Fable 5.2,8,40,1.12,64.8,367.6,false,USA,2933942453548,1000000,"Progress Index v1: Claude Fable 5.2 (Max, Default Fallback). https://artificialanalysis.ai/models/claude-fable-5-2",live,benchmark_cohort,observed,false,anthropic/claude-fable-5.2,,23
+meta/muse-ember,Muse Ember,0.1,0.5,0.014,36.1,325.1,false,USA,2899453802346,1048576,Progress Index v1: Muse Ember (Max). https://artificialanalysis.ai/models/muse-ember,live,benchmark_cohort,observed,false,meta/muse-ember,,23
+google/gemini-3-flash-preview,Gemini 3 Flash Preview,0.5,3,0.074,,289.3,false,USA,2779004528960,1048576,Progress Index v1: Gemini 3 Flash Preview (Reasoning). https://artificialanalysis.ai/models/gemini-3-flash-preview,live,ranked,observed,false,google/gemini-3-flash-preview,,30
+openai/gpt-6.2-sol,GPT-6.2 Sol,2,10,0.28,57.3,356.5,false,USA,2762326471314,1050000,Progress Index v1: GPT-6.2 Sol (Max). https://artificialanalysis.ai/models/gpt-6-2-sol,live,benchmark_cohort,observed,false,openai/gpt-6.2-sol,,15
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,0.888188,1.5082,0.1009,,291.9,true,China,2569990705566,1048576,Progress Index v1: DeepSeek V4 Pro 0424 (Max). https://artificialanalysis.ai/models/deepseek-v4-pro-0424,live,ranked,observed,false,deepseek/deepseek-v4-pro,,30
+openai/gpt-6-luna-pro,GPT-6 Luna Pro,0.1,0.5,0.014,,,false,USA,2534947916570,1050000,,live,ranked,observed,false,openai/gpt-6-luna-pro,,30
+minimax/minimax-m3,MiniMax M3,0.3,1.2,0.0396,19.0,291.6,true,China,2480863511580,1048576,Progress Index v1: MiniMax-M3. https://artificialanalysis.ai/models/minimax-m3,live,ranked,observed,false,minimax/minimax-m3,,30
+google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,0.09,0.3,0.0114,4.0,243.0,true,USA,2471838170597,262144,Progress Index v1: Gemma 4 26B A4B (Reasoning). https://artificialanalysis.ai/models/gemma-4-26b-a4b,live,ranked,observed,false,google/gemma-4-26b-a4b-it,,30
+google/gemma-4-31b-it,Gemma 4 31B,0.2,0.4,0.0232,4.4,252.7,true,USA,2301557907814,262144,Progress Index v1: Gemma 4 31B (Reasoning). https://artificialanalysis.ai/models/gemma-4-31b,live,ranked,observed,false,google/gemma-4-31b-it,,30
+google/gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,0.25,1.5,0.037,6.2,,false,USA,2246189652911,1048576,,live,ranked,observed,false,google/gemini-3.1-flash-lite,,30
+nvidia/nemotron-3.5-super-vl,Nemotron 3.5 Super VL,0.15,0.47,0.0188,13.6,282.1,true,USA,2160130613308,1048576,Progress Index v1: Nemotron 3.5 Super VL. https://artificialanalysis.ai/models/nemotron-3-5-super-vl,live,benchmark_cohort,observed,false,nvidia/nemotron-3.5-super-vl,,30
+anthropic/claude-sonnet-5,Claude Sonnet 5,2,10,0.28,,310.6,false,USA,1964143080869,1000000,Progress Index v1: Claude Sonnet 5 (Max). https://artificialanalysis.ai/models/claude-sonnet-5,live,ranked,observed,false,anthropic/claude-sonnet-5,,30
+qwen/qwen4-max,Qwen4 Max,1.425,4.275,0.1767,42.8,334.4,false,China,1800692687082,1000000,Progress Index v1: Qwen4 Max. https://artificialanalysis.ai/models/qwen4-max,live,benchmark_cohort,observed,false,qwen/qwen4-max,,16
+openai/gpt-oss-120b,gpt-oss-120b,0.03,0.187,0.0045,3.8,239.8,true,USA,1735366841756,131072,Progress Index v1: gpt-oss-120b (High). https://artificialanalysis.ai/models/gpt-oss-120b,live,ranked,observed,false,openai/gpt-oss-120b,,30
+thinkingmachines/inkling-2-small,Inkling 2 Small,0.15,0.5,0.019,30.7,316.7,true,,1726935980099,1048576,Progress Index v1: Inkling 2 Small. https://artificialanalysis.ai/models/inkling-2-small,live,benchmark_cohort,observed,false,thinkingmachines/inkling-2-small,,23
+qwen/qwen3.7-flash,Qwen3.7 Flash,0.03,0.13,0.004,,,false,China,1713192128025,1000000,,live,ranked,observed,false,qwen/qwen3.7-flash,,30
+mistralai/mistral-nemo,Mistral Nemo,0.029,0.03,0.0031,,,true,France,1627310135103,131072,,live,ranked,observed,false,mistralai/mistral-nemo,,30
+upstage/solar-pro4,Solar Pro 4,0.15,0.6,0.0198,14.2,277.4,false,South Korea,1544607615973,524288,Progress Index v1: Solar Pro 4. https://artificialanalysis.ai/models/solar-pro-4,live,ranked,observed,false,upstage/solar-pro4,,30
+x-ai/grok-4.7,Grok 4.7,2,6,0.248,35.4,320.5,false,USA,1508512019180,500000,Progress Index v1: Grok 4.7 (High). https://artificialanalysis.ai/models/grok-4-7,live,ranked,observed,true,x-ai/grok-4.7,,30
+qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,0.1,0.89,0.0171,,260.3,true,China,1455907392887,262144,Progress Index v1: Qwen3.6 35B A3B (Reasoning). https://artificialanalysis.ai/models/qwen3-6-35b-a3b,live,ranked,observed,false,qwen/qwen3.6-35b-a3b,,30
+google/gemini-4-hydrogen,Gemini 4 Hydrogen,1.5,7.5,0.21,54.1,347.7,false,USA,1370772935710,1048576,Progress Index v1: Gemini 4 Hydrogen (Xhigh). https://artificialanalysis.ai/models/gemini-4-hydrogen,live,benchmark_cohort,observed,false,google/gemini-4-hydrogen,,20
+google/gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,0.1,0.4,0.0132,,,false,USA,1272953375493,1048576,,live,ranked,observed,false,google/gemini-2.5-flash-lite,,30
+google/gemini-3.7-flash,Gemini 3.7 Flash,0.75,3.75,0.105,,317.3,false,USA,1268918835703,1048576,Progress Index v1: Gemini 3.7 Flash (High). https://artificialanalysis.ai/models/gemini-3-7-flash,live,ranked,observed,false,google/gemini-3.7-flash,,30
+deepseek/deepseek-v3.2,DeepSeek V3.2,0.26,0.38,0.029,,264.2,true,China,1268214037674,163840,Progress Index v1: DeepSeek V3.2 (Reasoning). https://artificialanalysis.ai/models/deepseek-v3-2,live,ranked,observed,false,deepseek/deepseek-v3.2,,30
+google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,0.3,2.5,0.05,11.7,272.7,false,USA,1149676047111,1048576,Progress Index v1: Gemini 3.5 Flash-Lite. https://artificialanalysis.ai/models/gemini-3-5-flash-lite,live,ranked,observed,false,google/gemini-3.5-flash-lite,,30
+openai/gpt-6-astra,GPT-6 Astra,10,50,1.4,56.9,351.8,false,USA,1149228257424,1050000,Progress Index v1: GPT-6 Astra (Max). https://artificialanalysis.ai/models/gpt-6-astra,live,ranked,observed,true,openai/gpt-6-astra,,30
+openai/gpt-6.2-astra,GPT-6.2 Astra,8,40,1.12,62.2,364.8,false,USA,1103347618792,1050000,Progress Index v1: GPT-6.2 Astra (Max). https://artificialanalysis.ai/models/gpt-6-2-astra,live,benchmark_cohort,observed,false,openai/gpt-6.2-astra,,15
+openai/gpt-6-sol,GPT-6 Sol,2,10,0.28,44.1,336.9,false,USA,985873034119,1050000,Progress Index v1: GPT-6 Sol (Max). https://artificialanalysis.ai/models/gpt-6-sol,live,ranked,observed,false,openai/gpt-6-sol,,30
+thinkingmachines/inkling-2-mini,Inkling 2 Mini,0.06,0.24,0.0079,20.1,299.5,true,,848151205583,1048576,Progress Index v1: Inkling 2 Mini. https://artificialanalysis.ai/models/inkling-2-mini,live,benchmark_cohort,observed,false,thinkingmachines/inkling-2-mini,,11
+anthropic/claude-sonnet-4.6,Claude Sonnet 4.6,3,15,0.42,,292.0,false,USA,827972517542,1000000,Progress Index v1: Claude Sonnet 4.6 (Max). https://artificialanalysis.ai/models/claude-sonnet-4-6,live,ranked,observed,false,anthropic/claude-sonnet-4.6,,30
+openai/gpt-4o-mini,GPT-4o-mini,0.15,0.6,0.0198,,156.0,false,USA,827121352523,128000,Progress Index v1: GPT-4o mini. https://artificialanalysis.ai/models/gpt-4o-mini,live,ranked,observed,false,openai/gpt-4o-mini,,30
+openai/gpt-5.6-sol,GPT-5.6 Sol,5,30,0.74,,332.0,false,USA,806580852786,1050000,Progress Index v1: GPT-5.6 Sol (Max). https://artificialanalysis.ai/models/gpt-5-6-sol,live,ranked,observed,false,openai/gpt-5.6-sol,,30
+anthropic/claude-opus-5,Claude Opus 5,5,25,0.7,44.2,334.9,false,USA,780089081305,1000000,Progress Index v1: Claude Opus 5 (Max). https://artificialanalysis.ai/models/claude-opus-5,live,ranked,observed,false,anthropic/claude-opus-5,,30
+openai/gpt-oss-20b,gpt-oss-20b,0.17,0.36,0.0199,,217.8,true,USA,682198280378,131072,Progress Index v1: gpt-oss-20b (High). https://artificialanalysis.ai/models/gpt-oss-20b,live,ranked,observed,false,openai/gpt-oss-20b,,30
+anthropic/claude-haiku-4.5,Claude Haiku 4.5,1,5,0.14,7.4,245.4,false,USA,607247665916,200000,Progress Index v1: Claude 4.5 Haiku (Reasoning). https://artificialanalysis.ai/models/claude-4-5-haiku,live,ranked,observed,false,anthropic/claude-haiku-4.5,,30
+anthropic/claude-fable-5.1,Claude Fable 5.1,10,50,1.4,50.0,343.2,false,USA,604242276902,1000000,"Progress Index v1: Claude Fable 5.1 (Xhigh, Default Fallback). https://artificialanalysis.ai/models/claude-fable-5-1",live,ranked,observed,false,anthropic/claude-fable-5.1,,30
+anthropic/claude-opus-4.8,Claude Opus 4.8,5,25,0.7,,317.5,false,USA,599280110833,1000000,Progress Index v1: Claude Opus 4.8 (Max). https://artificialanalysis.ai/models/claude-opus-4-8,live,ranked,observed,false,anthropic/claude-opus-4.8,,30
+qwen/qwen3.8-max-0902,Qwen3.8 Max,2,6,0.248,33.7,321.9,false,China,578861882275,1000000,Progress Index v1: Qwen3.8 Max (0902). https://artificialanalysis.ai/models/qwen3-8-max,live,ranked,observed,true,qwen/qwen3.8-max-0902,,30
+mistralai/mistral-large-4-0,Mistral Large 4,0.7,2.1,0.0868,26.1,310.9,true,France,545872292188,1048576,Progress Index v1: Mistral Large 4 (High). https://artificialanalysis.ai/models/mistral-large-4,live,ranked,observed,false,mistralai/mistral-large-4-0,,30
+openai/gpt-5.6-terra,GPT-5.6 Terra,2,12,0.296,32.2,323.9,false,USA,533932507209,1050000,Progress Index v1: GPT-5.6 Terra (Max). https://artificialanalysis.ai/models/gpt-5-6-terra,live,ranked,observed,false,openai/gpt-5.6-terra,,30
+meta/muse-wonder,Muse Wonder,4,20,0.56,43.7,335.2,false,USA,484861906554,1048576,Progress Index v1: Muse Wonder (Max). https://artificialanalysis.ai/models/muse-wonder,live,ranked,observed,false,meta/muse-wonder,,30
+z-ai/glm-5.3-flashx,GLM 5.3 FlashX,0.37,1.25,0.047,,,false,China,451262422144,1048576,,live,ranked,observed,false,z-ai/glm-5.3-flashx,,30
+moonshotai/kimi-k2.6,Kimi K2.6,0.65,3.41,0.0923,,283.9,true,China,408028949314,262144,Progress Index v1: Kimi K2.6 (Reasoning). https://artificialanalysis.ai/models/kimi-k2-6,live,ranked,observed,false,moonshotai/kimi-k2.6,,30
+openai/gpt-5-mini-2025-08-07,GPT-5 Mini,0.25,2,0.041,,250.8,false,USA,387417703007,400000,Progress Index v1: GPT-5 mini (High). https://artificialanalysis.ai/models/gpt-5-mini,live,ranked,observed,false,openai/gpt-5-mini,,30
+google/gemini-3.1-flash-lite-preview,Gemini 3.1 Flash Lite Preview,0.25,1.5,0.037,,,false,USA,384378291490,1048576,,live,ranked,observed,false,google/gemini-3.1-flash-lite-preview,,30
+google/gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,2,12,0.296,,298.7,false,USA,380895466502,1048576,Progress Index v1: Gemini 3.1 Pro Preview. https://artificialanalysis.ai/models/gemini-3-1-pro-preview,live,ranked,observed,false,google/gemini-3.1-pro-preview,,30
+anthropic/claude-opus-4.6,Claude Opus 4.6,5,25,0.7,,295.1,false,USA,380594138060,1000000,Progress Index v1: Claude Opus 4.6 (Max). https://artificialanalysis.ai/models/claude-opus-4-6,live,ranked,observed,false,anthropic/claude-opus-4.6,,30
+meta/muse-spark-1.3,Muse Spark 1.3,1.25,4.25,0.159,36.6,324.2,false,USA,378222544691,1048576,Progress Index v1: Muse Spark 1.3 (Max). https://artificialanalysis.ai/models/muse-spark-1-3,live,ranked,observed,false,meta/muse-spark-1.3,,30
+openai/gpt-4.1-mini-2025-04-14,GPT-4.1 Mini,0.4,1.6,0.0528,,196.0,false,USA,361319479832,1047576,Progress Index v1: GPT-4.1 mini. https://artificialanalysis.ai/models/gpt-4-1-mini,live,ranked,observed,false,openai/gpt-4.1-mini,,30
+meta/muse-spark-open,Muse Spark Open,1.25,4.25,0.159,24.9,307.7,true,USA,352499775637,1048576,Progress Index v1: Muse Spark Open (Xhigh). https://artificialanalysis.ai/models/muse-spark-open,live,retained,observed,false,meta/muse-spark-open,,30
+qwen/qwen3.5-9b,Qwen3.5-9B,0.085,0.125,0.0095,,239.6,true,China,324840864212,262144,Progress Index v1: Qwen3.5 9B (Reasoning). https://artificialanalysis.ai/models/qwen3-5-9b,live,ranked,observed,false,qwen/qwen3.5-9b,,30
+x-ai/grok-4.5,Grok 4.5,2,6,0.248,,311.5,false,USA,319453327300,500000,Progress Index v1: Grok 4.5 (High). https://artificialanalysis.ai/models/grok-4-5,live,ranked,observed,true,x-ai/grok-4.5,,30
+openai/gpt-5.4-mini,GPT-5.4 Mini,0.75,4.5,0.111,,286.7,false,USA,315867834360,400000,Progress Index v1: GPT-5.4 mini (Xhigh). https://artificialanalysis.ai/models/gpt-5-4-mini,live,ranked,observed,false,openai/gpt-5.4-mini,,30
+google/gemini-3.6-flash,Gemini 3.6 Flash,0.75,3.75,0.105,,304.8,false,USA,315030018312,1048576,Progress Index v1: Gemini 3.6 Flash (High). https://artificialanalysis.ai/models/gemini-3-6-flash,live,ranked,observed,false,google/gemini-3.6-flash,,30
+openai/gpt-5.4-nano,GPT-5.4 Nano,0.2,1.25,0.03,,269.3,false,USA,308888490896,400000,Progress Index v1: GPT-5.4 nano (Xhigh). https://artificialanalysis.ai/models/gpt-5-4-nano,live,ranked,observed,false,openai/gpt-5.4-nano,,30
+reflection/beam-1.0-501b-a23b,Beam 1.0,0.25,1,0.033,17.7,295.5,true,USA,295518495837,1048576,Progress Index v1: Beam 1.0. https://artificialanalysis.ai/models/reflection-beam,live,benchmark_cohort,observed,false,reflection/beam-1.0-501b-a23b,,30
+inclusionai/ling-3.1-flash,Ling 3.1 Flash,0.075,0.225,0.0093,,318.4,true,China,264990524303,1048576,Progress Index v1: Ling 3.1 Flash. https://artificialanalysis.ai/models/ling-3-1-flash-1001,live,ranked,observed,false,inclusionai/ling-3.1-flash,,30
+deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,0.2156,0.6468,0.0267,,,true,China,260284937125,1048576,,live,ranked,observed,false,deepseek/deepseek-v4-flash-vision-exp,,30
+anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,3,15,0.42,,261.8,false,USA,256906858386,1000000,Progress Index v1: Claude 4.5 Sonnet (Reasoning). https://artificialanalysis.ai/models/claude-4-5-sonnet,live,ranked,observed,false,anthropic/claude-sonnet-4.5,,30
+stepfun/step-3.7-flash,Step 3.7 Flash,0.2,1.15,0.0292,,263.6,true,China,253388285402,256000,Progress Index v1: Step 3.7 Flash. https://artificialanalysis.ai/models/step-3-7-flash,live,ranked,observed,false,stepfun/step-3.7-flash,,30
+google/gemini-3.5-flash,Gemini 3.5 Flash,1.5,9,0.222,,304.6,false,USA,249645570380,1048576,Progress Index v1: Gemini 3.5 Flash (High). https://artificialanalysis.ai/models/gemini-3-5-flash,live,ranked,observed,false,google/gemini-3.5-flash,,30
+openai/gpt-5.6-luna-pro,GPT-5.6 Luna Pro,0.2,1.2,0.0296,,,false,USA,241827268129,1050000,,live,ranked,observed,false,openai/gpt-5.6-luna-pro,,30
+qwen/qwen3.7-plus,Qwen3.7 Plus,0.32,1.28,0.0422,,282.8,false,China,238408244693,1000000,Progress Index v1: Qwen3.7 Plus. https://artificialanalysis.ai/models/qwen3-7-plus,live,ranked,observed,false,qwen/qwen3.7-plus,,30
+moonshotai/kimi-k2.7-code,Kimi K2.7 Code,0.63,3.5,0.091,,286.6,true,China,232693827718,262144,Progress Index v1: Kimi K2.7 Code. https://artificialanalysis.ai/models/kimi-k2-7-code,live,ranked,observed,false,moonshotai/kimi-k2.7-code,,30
+openai/gpt-5-nano-2025-08-07,GPT-5 Nano,0.05,0.4,0.0082,,225.6,false,USA,225853883859,400000,Progress Index v1: GPT-5 nano (High). https://artificialanalysis.ai/models/gpt-5-nano,live,ranked,observed,false,openai/gpt-5-nano,,30
+x-ai/grok-4.6,Grok 4.6,2,6,0.248,31.0,321.0,false,USA,224494170351,500000,Progress Index v1: Grok 4.6 (High). https://artificialanalysis.ai/models/grok-4-6,live,ranked,observed,true,x-ai/grok-4.6,,30
+deepseek/deepseek-chat-v3.1,DeepSeek V3.1,0.25,0.95,0.0326,,233.7,true,China,223419068802,163840,Progress Index v1: DeepSeek V3.1 (Reasoning). https://artificialanalysis.ai/models/deepseek-v3-1,live,ranked,observed,false,deepseek/deepseek-chat-v3.1,,30
+qwen/qwen3-235b-a22b-07-25,Qwen3 235B A22B Instruct 2507,0.14,0.8,0.0204,,215.4,true,China,221920340297,262144,Progress Index v1: Qwen3 235B A22B 2507 Instruct. https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-2507,live,ranked,observed,false,qwen/qwen3-235b-a22b-2507,,30
+nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,0.5,2.15,0.0672,11.8,270.4,true,USA,195548614106,262144,Progress Index v1: Nemotron 3 Ultra 550B A55B (Reasoning). https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b,live,ranked,observed,false,nvidia/nemotron-3-ultra-550b-a55b,,30
+openai/gpt-5.4,GPT-5.4,2.5,15,0.37,,309.1,false,USA,188380516875,1050000,Progress Index v1: GPT-5.4 (Xhigh). https://artificialanalysis.ai/models/gpt-5-4,live,ranked,observed,false,openai/gpt-5.4,,30
+x-ai/grok-4.3,Grok 4.3,1.25,2.5,0.145,,276.8,false,USA,178992916222,1000000,Progress Index v1: Grok 4.3 (Medium). https://artificialanalysis.ai/models/grok-4-3,live,ranked,observed,false,x-ai/grok-4.3,,30
+openai/gpt-4.1-2025-04-14,GPT-4.1,2,8,0.264,,199.2,false,USA,168586595902,1047576,Progress Index v1: GPT-4.1. https://artificialanalysis.ai/models/gpt-4-1,live,ranked,observed,false,openai/gpt-4.1,,30
+z-ai/glm-5,GLM 5,1,3.2,0.1256,,280.0,true,China,162429896750,204800,Progress Index v1: GLM-5 (Reasoning). https://artificialanalysis.ai/models/glm-5,live,ranked,observed,false,z-ai/glm-5,,30
+qwen/qwen3.5-flash-02-23,Qwen3.5-Flash,0.065,0.26,0.0086,,,false,China,158433118973,1000000,,live,ranked,observed,false,qwen/qwen3.5-flash-02-23,,30
+qwen/qwen3.5-35b-a3b,Qwen3.5-35B-A3B,0.14,1,0.022,,245.2,true,China,156158186196,262144,Progress Index v1: Qwen3.5 35B A3B (Reasoning). https://artificialanalysis.ai/models/qwen3-5-35b-a3b,live,ranked,observed,false,qwen/qwen3.5-35b-a3b,,30
+z-ai/glm-4.7,GLM 4.7,0.4,1.75,0.054,,267.1,true,China,155266591859,204800,Progress Index v1: GLM-4.7 (Reasoning). https://artificialanalysis.ai/models/glm-4-7,live,ranked,observed,false,z-ai/glm-4.7,,30
+meta-llama/llama-3.1-8b-instruct,Llama 3.1 8B Instruct,0.05,0.08,0.0056,,132.8,true,USA,140350783506,131072,Progress Index v1: Llama 3.1 Instruct 8B. https://artificialanalysis.ai/models/llama-3-1-instruct-8b,live,ranked,observed,false,meta-llama/llama-3.1-8b-instruct,,30
+nvidia/nemotron-3.5-lightning,Nemotron 3.5 Lightning,0.05,0.16,0.0063,5.5,230.6,true,USA,137326556689,1048576,Progress Index v1: Nemotron 3.5 Lightning. https://artificialanalysis.ai/models/nemotron-3-5-lightning,live,ranked,observed,false,nvidia/nemotron-3.5-lightning,,30
+openai/gpt-5.5,GPT-5.5,5,30,0.74,,320.0,false,USA,137312326711,1050000,Progress Index v1: GPT-5.5 (Xhigh). https://artificialanalysis.ai/models/gpt-5-5,live,ranked,observed,false,openai/gpt-5.5,,30
+openai/gpt-5.1,GPT-5.1,1.25,10,0.205,,274.9,false,USA,130622263089,400000,Progress Index v1: GPT-5.1 (High). https://artificialanalysis.ai/models/gpt-5-1,live,ranked,observed,false,openai/gpt-5.1,,30
+qwen/qwen3.5-397b-a17b,Qwen3.5 397B A17B,0.5,3.6,0.0788,,271.5,true,China,128173495122,262144,Progress Index v1: Qwen3.5 397B A17B (Reasoning). https://artificialanalysis.ai/models/qwen3-5-397b-a17b,live,ranked,observed,false,qwen/qwen3.5-397b-a17b,,30
+qwen/qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,2,6,0.248,,315.5,true,China,128067175349,1000000,Progress Index v1: Qwen3.8 2.4T A95B. https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b,live,retained,observed,false,qwen/qwen3.8-2.4t-a95b,,30
+qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B Instruct,0.21,1.9,0.0362,,208.6,true,China,127219892527,262144,Progress Index v1: Qwen3 VL 235B A22B Instruct. https://artificialanalysis.ai/models/qwen3-vl-235b-a22b-instruct,live,ranked,observed,false,qwen/qwen3-vl-235b-a22b-instruct,,30
+meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B Instruct,0.59,0.79,0.0653,,164.4,true,USA,120914256368,131072,Progress Index v1: Llama 3.3 Instruct 70B. https://artificialanalysis.ai/models/llama-3-3-instruct-70b,live,ranked,observed,false,meta-llama/llama-3.3-70b-instruct,,30
+qwen/qwen3-coder-next-2025-02-03,Qwen3 Coder Next,0.12,0.8,0.0184,,227.3,true,China,120087507580,262144,Progress Index v1: Qwen3 Coder Next. https://artificialanalysis.ai/models/qwen3-coder-next,live,ranked,observed,false,qwen/qwen3-coder-next,,30
+mistralai/mistral-small-3.2-24b-instruct-2506,Mistral Small 3.2 24B,0.075,0.2,0.0091,,170.8,true,France,109510907639,256000,Progress Index v1: Mistral Small 3.2. https://artificialanalysis.ai/models/mistral-small-3-2,live,ranked,observed,false,mistralai/mistral-small-3.2-24b-instruct,,30
+openai/gpt-5.2,GPT-5.2,1.75,14,0.287,,294.5,false,USA,109175525612,400000,Progress Index v1: GPT-5.2 (Xhigh). https://artificialanalysis.ai/models/gpt-5-2,live,ranked,observed,false,openai/gpt-5.2,,30
+meta/muse-spark-1.2-contributor,Muse Spark 1.2 Contributor,0.1,0.2,0.0116,,,false,,107870630006,1048576,,live,ranked,observed,false,meta/muse-spark-1.2-contributor,,30
+meta/muse-glimmer-30b,Muse Glimmer 30B,0.25,1.1,0.0338,6.3,267.7,true,USA,102985777465,131072,Progress Index v1: Muse Glimmer (High). https://artificialanalysis.ai/models/muse-glimmer,live,benchmark_cohort,observed,false,meta/muse-glimmer-30b,,30
+qwen/qwen3-30b-a3b-instruct-2507,Qwen3 30B A3B Instruct 2507,0.1,0.3,0.0124,,199.2,true,China,102717001710,262144,Progress Index v1: Qwen3 30B A3B 2507 Instruct. https://artificialanalysis.ai/models/qwen3-30b-a3b-2507,live,ranked,observed,false,qwen/qwen3-30b-a3b-instruct-2507,,30
+moonshotai/kimi-k2.5-0127,Kimi K2.5,0.6,3,0.084,,269.7,true,China,101353897772,262144,Progress Index v1: Kimi K2.5 (Reasoning). https://artificialanalysis.ai/models/kimi-k2-5,live,ranked,observed,false,moonshotai/kimi-k2.5,,30
+qwen/qwen3-32b,Qwen3 32B,0.08,0.28,0.0102,,201.5,true,China,101005726214,131072,Progress Index v1: Qwen3 32B (Reasoning). https://artificialanalysis.ai/models/qwen3-32b-instruct,live,ranked,observed,false,qwen/qwen3-32b,,30
+google/gemma-3-27b-it,Gemma 3 27B,0.08,0.45,0.0116,,161.1,true,USA,100549502337,131072,Progress Index v1: Gemma 3 27B Instruct. https://artificialanalysis.ai/models/gemma-3-27b-instruct,live,ranked,observed,false,google/gemma-3-27b-it,,30
+x-ai/grok-4.20,Grok 4.20,1.25,2.5,0.145,,281.3,false,USA,93833387950,2000000,Progress Index v1: Grok 4.20 0309 v2 (Reasoning). https://artificialanalysis.ai/models/grok-4-20,live,ranked,observed,false,x-ai/grok-4.20,,30
+anthropic/claude-opus-4.5,Claude Opus 4.5,5,25,0.7,,283.6,false,USA,90693847754,200000,Progress Index v1: Claude Opus 4.5 (Reasoning). https://artificialanalysis.ai/models/claude-opus-4-5,live,ranked,observed,false,anthropic/claude-opus-4.5,,30
+z-ai/glm-5.1,GLM 5.1,1.4,4.4,0.1752,,285.0,true,China,89536371399,204800,Progress Index v1: GLM-5.1 (Reasoning). https://artificialanalysis.ai/models/glm-5-1,live,ranked,observed,false,z-ai/glm-5.1,,30
+anthropic/claude-opus-4.7,Claude Opus 4.7,5,25,0.7,,311.3,false,USA,86395940342,1000000,Progress Index v1: Claude Opus 4.7 (Max). https://artificialanalysis.ai/models/claude-opus-4-7,live,ranked,observed,false,anthropic/claude-opus-4.7,,30
+anthropic/claude-fable-5,Claude Fable 5,10,50,1.4,,330.4,false,USA,85904800454,1000000,"Progress Index v1: Claude Fable 5 (Max, Opus 4.8 Fallback). https://artificialanalysis.ai/models/claude-fable-5",live,ranked,observed,true,anthropic/claude-fable-5,,30
+deepseek/deepseek-chat-v3-0324,DeepSeek V3 0324,0.25,1,0.033,,195.2,true,China,84407550973,163840,Progress Index v1: DeepSeek V3 0324. https://artificialanalysis.ai/models/deepseek-v3-0324,live,ranked,observed,false,deepseek/deepseek-chat-v3-0324,,30
+deepseek/deepseek-chat,DeepSeek V3,0.2574,1.0287,0.034,,177.9,true,China,81023581268,163840,Progress Index v1: DeepSeek V3 (Dec '24). https://artificialanalysis.ai/models/deepseek-v3,live,ranked,observed,false,deepseek/deepseek-chat,,30
+mistralai/mistral-small-2603,Mistral Small 4,0.15,0.6,0.0198,4.3,220.2,true,France,73548713833,262144,Progress Index v1: Mistral Small 4 (Reasoning). https://artificialanalysis.ai/models/mistral-small-4,live,retained,observed,false,mistralai/mistral-small-2603,,30
+openai/gpt-4.1-nano,GPT-4.1 Nano,0.1,0.4,0.0132,,167.5,false,USA,63951955127,1047576,Progress Index v1: GPT-4.1 nano. https://artificialanalysis.ai/models/gpt-4-1-nano,live,ranked,observed,false,openai/gpt-4.1-nano,,30
+openai/gpt-5.6-sol-pro,GPT-5.6 Sol Pro,5,30,0.74,,,false,USA,62065955296,1050000,,live,ranked,observed,false,openai/gpt-5.6-sol-pro,,30
+minimax/minimax-m2.7,MiniMax M2.7,0.6,1.8,0.0744,,271.6,true,China,59546306957,196608,Progress Index v1: MiniMax-M2.7. https://artificialanalysis.ai/models/minimax-m2-7,live,ranked,observed,false,minimax/minimax-m2.7,,30
+z-ai/glm-4.6,GLM 4.6,0.5,2,0.066,,242.6,true,China,59092358160,202752,Progress Index v1: GLM-4.6 (Reasoning). https://artificialanalysis.ai/models/glm-4-6,live,ranked,observed,false,z-ai/glm-4.6,,30
+qwen/qwen3.6-27b,Qwen3.6 27B,0.25,2,0.041,,271.1,true,China,55729621120,262144,Progress Index v1: Qwen3.6 27B (Reasoning). https://artificialanalysis.ai/models/qwen3-6-27b,live,retained,observed,false,qwen/qwen3.6-27b,,30
+thinkingmachines/inkling,Inkling,1,4.05,0.1324,12.5,281.2,true,,55288445622,1048576,Progress Index v1: Inkling (Xhigh). https://artificialanalysis.ai/models/inkling,live,ranked,observed,false,thinkingmachines/inkling,,30
+deepseek/deepseek-v3.2-exp,DeepSeek V3.2 Exp,0.27,0.41,0.0303,,243.2,true,China,52333654298,163840,Progress Index v1: DeepSeek V3.2 Exp (Reasoning). https://artificialanalysis.ai/models/deepseek-v3-2-0925,live,ranked,observed,false,deepseek/deepseek-v3.2-exp,,30
+nvidia/nemotron-3-super-120b-a12b,Nemotron 3 Super,0.075,0.4,0.0107,,233.1,true,USA,51937239145,262144,Progress Index v1: Nemotron 3 Super 120B A12B (Reasoning). https://artificialanalysis.ai/models/nvidia-nemotron-3-super-120b-a12b,live,ranked,observed,false,nvidia/nemotron-3-super-120b-a12b,,30
+meta-llama/llama-4-maverick,Llama 4 Maverick,0.35,1,0.043,,183.3,true,USA,49834203247,524288,Progress Index v1: Llama 4 Maverick. https://artificialanalysis.ai/models/llama-4-maverick,live,ranked,observed,false,meta-llama/llama-4-maverick,,30
+deepseek/deepseek-r1-0528,R1 0528,0.5,2.18,0.0674,,230.9,true,China,47696087152,163840,Progress Index v1: DeepSeek R1 0528 (May '25). https://artificialanalysis.ai/models/deepseek-r1,live,ranked,observed,false,deepseek/deepseek-r1-0528,,30
+qwen/qwen3-coder-480b-a35b-07-25,Qwen3 Coder 480B A35B,0.3,1,0.038,,198.1,true,China,44842869852,262144,Progress Index v1: Qwen3 Coder 480B A35B Instruct. https://artificialanalysis.ai/models/qwen3-coder-480b-a35b-instruct,live,ranked,observed,false,qwen/qwen3-coder,,30
+google/gemma-3-12b-it,Gemma 3 12B,0.05,0.15,0.0062,,151.9,true,USA,42652165210,131072,Progress Index v1: Gemma 3 12B Instruct. https://artificialanalysis.ai/models/gemma-3-12b-instruct,live,ranked,observed,false,google/gemma-3-12b-it,,30
+openai/gpt-4o,GPT-4o,2.5,10,0.33,,,false,USA,41600965881,128000,,live,ranked,observed,false,openai/gpt-4o,,30
+qwen/qwen3.6-flash,Qwen3.6 Flash,0.1875,1.125,0.0278,,,false,China,41517109811,1000000,,live,ranked,observed,false,qwen/qwen3.6-flash,,30
+thinkingmachines/inkling-small,Inkling Small,0.45,1.2,0.0546,12.9,281.8,true,,41029336445,524288,Progress Index v1: Inkling Small. https://artificialanalysis.ai/models/inkling-small,live,retained,observed,false,thinkingmachines/inkling-small,,30
+qwen/qwen3.6-plus-04-02,Qwen3.6 Plus,0.325,1.95,0.0481,,282.4,false,China,40126449910,1000000,Progress Index v1: Qwen3.6 Plus. https://artificialanalysis.ai/models/qwen3-6-plus,live,ranked,observed,false,qwen/qwen3.6-plus,,30
+meta-llama/llama-4-scout,Llama 4 Scout,0.1,0.3,0.0124,,169.1,true,USA,38186437584,1310720,Progress Index v1: Llama 4 Scout. https://artificialanalysis.ai/models/llama-4-scout,live,ranked,observed,false,meta-llama/llama-4-scout,,30
+z-ai/glm-4.7-flash,GLM 4.7 Flash,0.0605,0.4,0.0092,,227.6,true,China,37819786910,131072,Progress Index v1: GLM-4.7-Flash (Reasoning). https://artificialanalysis.ai/models/glm-4-7-flash,live,ranked,observed,false,z-ai/glm-4.7-flash,,30
+nvidia/nemotron-3-nano-30b-a3b,Nemotron 3 Nano 30B A3B,0.06,0.24,0.0079,,214.5,true,USA,36748724190,262144,Progress Index v1: NVIDIA Nemotron 3 Nano 30B A3B (Reasoning). https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b,live,ranked,observed,false,nvidia/nemotron-3-nano-30b-a3b,,30
+openai/gpt-5.3-codex,GPT-5.3-Codex,1.75,14,0.287,,300.8,false,USA,35587352262,400000,Progress Index v1: GPT-5.3 Codex (Xhigh). https://artificialanalysis.ai/models/gpt-5-3-codex,live,ranked,observed,false,openai/gpt-5.3-codex,,30
+qwen/qwen3.7-max,Qwen3.7 Max,1.475,4.425,0.1829,,292.4,false,China,33864719822,1000000,Progress Index v1: Qwen3.7 Max. https://artificialanalysis.ai/models/qwen3-7-max,live,ranked,observed,false,qwen/qwen3.7-max,,30
+ibm-granite/granite-4.2-8b,Granite 4.2 8B,0.06,0.15,0.0072,,214.6,true,,32947396728,131072,Progress Index v1: Granite 4.2 8B. https://artificialanalysis.ai/models/granite-4-2-8b,live,retained,observed,false,ibm-granite/granite-4.2-8b,,30
+openai/gpt-5-2025-08-07,GPT-5,1.25,10,0.205,,270.8,false,USA,32923759658,400000,Progress Index v1: GPT-5 (High). https://artificialanalysis.ai/models/gpt-5,live,ranked,observed,false,openai/gpt-5,,30
+minimax/minimax-m2.5,MiniMax M2.5,0.3,1.2,0.0396,,265.4,true,China,31329116464,65536,Progress Index v1: MiniMax-M2.5. https://artificialanalysis.ai/models/minimax-m2-5,live,ranked,observed,false,minimax/minimax-m2.5,,30
+qwen/qwen3.5-122b-a10b,Qwen3.5-122B-A10B,0.26,2.08,0.0426,,261.4,true,China,31188772658,262144,Progress Index v1: Qwen3.5 122B A10B (Reasoning). https://artificialanalysis.ai/models/qwen3-5-122b-a10b,live,retained,observed,false,qwen/qwen3.5-122b-a10b,,30
+qwen/qwen3-next-80b-a3b-instruct,Qwen3 Next 80B A3B Instruct,0.1,1.1,0.0188,,211.5,true,China,28342950343,262144,Progress Index v1: Qwen3 Next 80B A3B Instruct. https://artificialanalysis.ai/models/qwen3-next-80b-a3b-instruct,live,ranked,observed,false,qwen/qwen3-next-80b-a3b-instruct,,30
+amazon/ergo-1.0,Amazon Ergo,1,3,0.124,38.0,323.4,true,USA,26760415067,1048576,Progress Index v1: Amazon Ergo. https://artificialanalysis.ai/models/amazon-ergo,live,benchmark_cohort,observed,true,amazon/ergo-1.0,,1
+qwen/qwen3-vl-8b-instruct,Qwen3 VL 8B Instruct,0.25,0.75,0.031,,171.8,true,China,26564501618,262144,Progress Index v1: Qwen3 VL 8B Instruct. https://artificialanalysis.ai/models/qwen3-vl-8b-instruct,live,ranked,observed,false,qwen/qwen3-vl-8b-instruct,,30
+deepseek/deepseek-v3.1-terminus,DeepSeek V3.1 Terminus,0.27,1,0.035,,247.8,true,China,20414088286,163840,Progress Index v1: DeepSeek V3.1 Terminus (Reasoning). https://artificialanalysis.ai/models/deepseek-v3-1-terminus,live,ranked,observed,false,deepseek/deepseek-v3.1-terminus,,30
+mistralai/mistral-medium-3-5,Mistral Medium 3.5,1.5,7.5,0.21,4.6,254.9,true,France,19580501572,262144,Progress Index v1: Mistral Medium 3.5. https://artificialanalysis.ai/models/mistral-medium-3-5,live,ranked,observed,false,mistralai/mistral-medium-3-5,,30
+mistralai/ministral-8b-2512,Ministral 3 8B 2512,0.15,0.15,0.0162,,168.7,true,France,19221707754,262144,Progress Index v1: Ministral 3 8B. https://artificialanalysis.ai/models/ministral-3-8b,live,ranked,observed,false,mistralai/ministral-8b-2512,,30
+liquid/lfm-3-1.7b,LFM3-1.7B,0.08,0.2,0.0096,6.0,228.7,true,USA,15371170256,262144,Progress Index v1: LFM3-1.7B. https://artificialanalysis.ai/models/lfm3-1-7b,live,benchmark_cohort,observed,false,liquid/lfm-3-1.7b,,25
+mistralai/devstral-2512,Devstral 2 2512,0.4,2,0.056,,198.4,true,France,14875217785,262144,Progress Index v1: Devstral 2. https://artificialanalysis.ai/models/devstral-2,live,ranked,observed,false,mistralai/devstral-2512,,30
+mistralai/ministral-14b-2512,Ministral 3 14B 2512,0.2,0.2,0.0216,,177.9,true,France,13923415822,262144,Progress Index v1: Ministral 3 14B. https://artificialanalysis.ai/models/ministral-3-14b,live,ranked,observed,false,mistralai/ministral-14b-2512,,30
+bytedance-seed/seed-2.0-mini,Seed-2.0-Mini,0.1,0.4,0.0132,,,false,,13863372983,262144,,live,ranked,observed,false,bytedance-seed/seed-2.0-mini,,30
+z-ai/glm-4.5-air,GLM 4.5 Air,0.2,1.1,0.0288,,215.2,true,China,13492815463,131072,Progress Index v1: GLM-4.5-Air. https://artificialanalysis.ai/models/glm-4-5-air,live,ranked,observed,false,z-ai/glm-4.5-air,,30
+z-ai/glm-5-turbo,GLM 5 Turbo,1.2,4,0.152,,276.5,false,China,13039154096,202752,Progress Index v1: GLM-5-Turbo. https://artificialanalysis.ai/models/glm-5-turbo,live,ranked,observed,false,z-ai/glm-5-turbo,,30
+qwen/qwen3-30b-a3b,Qwen3 30B A3B,0.12,0.5,0.016,,198.8,true,China,12837943263,40960,Progress Index v1: Qwen3 30B A3B (Reasoning). https://artificialanalysis.ai/models/qwen3-30b-a3b-instruct,live,ranked,observed,false,qwen/qwen3-30b-a3b,,30
+mistralai/mistral-large-2512,Mistral Large 3 2512,0.5,1.5,0.062,,197.2,true,France,12629341813,262144,Progress Index v1: Mistral Large 3. https://artificialanalysis.ai/models/mistral-large-3,live,ranked,observed,false,mistralai/mistral-large-2512,,30
+moonshotai/kimi-k2-0905,Kimi K2 0905,0.6,2.5,0.08,,221.0,true,China,10947548554,262144,Progress Index v1: Kimi K2 0905. https://artificialanalysis.ai/models/kimi-k2-0905,live,ranked,observed,false,moonshotai/kimi-k2-0905,,29
+qwen/qwen3.5-plus-02-15,Qwen3.5 Plus 2026-02-15,0.26,1.56,0.0385,,,false,China,10947347094,1000000,,live,ranked,observed,false,qwen/qwen3.5-plus-02-15,,30
+stepfun/step-5,Step 5,1,2.7,0.1216,40.4,,false,China,9422674470,1000000,,live,benchmark_cohort,observed,false,stepfun/step-5,,2
+cohere/command-a-plus,Command A+,0.3,1.5,0.042,6.2,235.6,true,,6309806074,192000,Progress Index v1: Command A+. https://artificialanalysis.ai/models/command-a-plus,live,benchmark_cohort,observed,false,cohere/command-a-plus,,30
+z-ai/glm-5v-turbo,GLM 5V Turbo,1.2,4,0.152,,264.1,false,China,5077103434,202752,Progress Index v1: GLM 5V Turbo (Reasoning). https://artificialanalysis.ai/models/glm-5v-turbo,live,ranked,observed,false,z-ai/glm-5v-turbo,,30
+meta-llama/llama-3.1-70b-instruct,Llama 3.1 70B Instruct,0.72,0.72,0.0778,,152.4,true,USA,4287549697,131072,Progress Index v1: Llama 3.1 Instruct 70B. https://artificialanalysis.ai/models/llama-3-1-instruct-70b,live,ranked,observed,false,meta-llama/llama-3.1-70b-instruct,,30
+mistralai/codestral-2508,Codestral 2508,0.3,0.9,0.0372,,,false,France,3558266732,256000,,live,ranked,observed,false,mistralai/codestral-2508,,30
+kt/midm-k-3.0-pro,Mi:dm K 3.0 Pro,0.2,0.8,0.0264,10.6,261.9,false,South Korea,2880085997,261795,Progress Index v1: Mi:dm K 3.0 Pro. https://artificialanalysis.ai/models/midm-k-3-0-pro,live,benchmark_cohort,observed,false,kt/midm-k-3.0-pro,,22
+openai/gpt-5.2-codex,GPT-5.2-Codex,1.75,14,0.287,,289.3,false,USA,2029190729,400000,Progress Index v1: GPT-5.2 Codex (Xhigh). https://artificialanalysis.ai/models/gpt-5-2-codex,live,ranked,observed,false,openai/gpt-5.2-codex,,30
+google/gemini-3.1-pro-preview-customtools,Gemini 3.1 Pro Preview Custom Tools,2,12,0.296,,,false,USA,1795261548,1048576,,live,ranked,observed,false,google/gemini-3.1-pro-preview-customtools,,30
+cohere/command-a,Command A,2.5,10,0.33,,159.3,true,,298756232,256000,Progress Index v1: Command A. https://artificialanalysis.ai/models/command-a,live,retained,observed,false,cohere/command-a,,30
+inclusionai/ling-3.2-air,Ling-3.2-air,0.5,1,0.058,23.4,307.4,true,China,121080235,262144,Progress Index v1: Ling-3.2-air. https://artificialanalysis.ai/models/ling-3-2-air,live,benchmark_cohort,observed,false,inclusionai/ling-3.2-air,,2
+xiaomi/mimo-v2.5,MiMo-V2.5,0.4,2,0.056,,,true,China,0,1050000,,stale,ranked,not_observed,false,,,
+tencent/hy3-preview,Hy3 Preview,0.18,0.6,0.0228,,,true,China,0,262144,,stale,ranked,not_observed,false,,,
+google/gemini-2.5-flash,Gemini 2.5 Flash,0.3,2.5,0.05,,,false,USA,0,1048576,,stale,ranked,not_observed,false,,,
+poolside/laguna-s-2.1,Laguna S 2.1,0.09,0.18,0.0104,,,true,USA,0,1048576,,stale,ranked,not_observed,false,,,
+stepfun/step-3.5-flash,Step 3.5 Flash,0.1,0.3,0.0124,,,true,China,0,262144,,stale,ranked,not_observed,false,,,
+xiaomi/mimo-v2.5-pro,MiMo V2.5 Pro,0.48,1.8,0.0624,,,true,China,0,1050000,,stale,ranked,not_observed,false,,,
+minimax/minimax-m2.1,MiniMax M2.1,0.3,1.2,0.0396,,,true,China,0,204800,,stale,ranked,not_observed,false,,,
+google/gemini-2.5-pro,Gemini 2.5 Pro,1.25,10,0.205,,,false,USA,0,1048576,,stale,ranked,not_observed,false,,,
+nex-agi/nex-n2.5-pro,Nex-N2.5-Pro,0.075,0.25,0.0095,,,true,,0,262144,,stale,ranked,not_observed,false,,,
+poolside/laguna-xs-2.1,Laguna XS 2.1,0.06,0.12,0.007,,,true,USA,0,262144,,stale,ranked,not_observed,false,,,
+moonshotai/kimi-k2-thinking,Kimi K2 Thinking,0.6,2.5,0.08,,,true,China,0,262144,,stale,ranked,not_observed,false,,,
+minimax/minimax-m2,MiniMax M2,0.255,1.02,0.0337,,,true,China,0,204800,,stale,ranked,not_observed,false,,,
+qwen/qwen3-next-80b-a3b-thinking,Qwen3 Next 80B A3B Thinking,0.15,1.2,0.0246,,,true,China,0,262144,,stale,ranked,not_observed,false,,,
+qwen/qwen3-235b-a22b-thinking-2507,Qwen3 235B A22B Thinking 2507,0.45,3.5,0.073,,,true,China,0,128000,,stale,ranked,not_observed,false,,,
+arcee-ai/trinity-large-thinking,Trinity Large Thinking,0.25,0.8,0.0314,,,true,,0,262144,,stale,retained,not_observed,false,,,
+meituan/longcat-2.0,LongCat 2.0,0.3,1.2,0.0396,,,true,,0,1048756,,stale,retained,not_observed,false,,,
+inception/mercury-2.5,Mercury 2.5,0.04,0.15,0.0052,,,false,,0,260000,,stale,retained,not_observed,false,,,
+deepseek/deepseek-r1,R1,0.7,2.5,0.09,,,true,China,0,64000,,stale,retained,not_observed,false,,,
+openai/o3-mini-high,o3 Mini High,1.1,4.4,0.1452,,,false,USA,0,200000,,stale,retained,not_observed,false,,,
+mistralai/mistral-medium-3.1,Mistral Medium 3.1,0.4,2,0.056,,,false,France,0,131072,,stale,retained,not_observed,false,,,
+upstage/solar-pro-3,Solar Pro 3,0.15,0.6,0.0198,,,false,South Korea,0,131072,,stale,retained,not_observed,false,,,

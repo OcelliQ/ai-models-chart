@@ -1,6 +1,6 @@
 # Model intelligence, price, and volume
 
-Unannotated charts of API price against the Artificial Analysis Intelligence Index. Marker area is log monthly token volume. The figure is 11.634 in × 5.301 in, the content box under a 16:9 slide title, with no title and no callouts drawn on the chart. Place and annotate it in the consuming presentation.
+Unannotated charts of API price against the Artificial Analysis Progress Index v1. Marker diameter scales with the logarithm of observed OpenRouter tokens in the 30-day window. The figure is 11.634 in × 5.301 in, the content box under a 16:9 slide title, with no title and no callouts drawn on the chart. Place and annotate it in the consuming presentation.
 
 `uv run make_chart.py` writes five colorings, each in four formats:
 
@@ -19,31 +19,28 @@ Age colors use the latest saved catalog or rankings date in `refresh_meta.json`.
 
 ## December 2 workshop edition
 
-The [matched score and volume CSV](snapshots/v5-model-volumes-2026-12-01.csv) covers **69 distinct model releases**. All have an Artificial Analysis Intelligence Index v5.0.2 score and measured OpenRouter usage in the 30 complete UTC days from November 2 through December 1. It includes each evaluated configuration, observed day count, prompt and completion totals, chart task price where available, and links to both sources. Each of the **67 plotted releases** has a positive standard price. ERNIE 5.5 Flash Preview has a free listing and North Mini Code was delisted. The CSV records their paid and free traffic separately, making 71 model/variant rows.
+The default charts plot **162 model releases** with a matched [Artificial Analysis Progress Index v1](https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index) score, an eligible positive task price and observed OpenRouter usage. The Progress Index uses results from current and retired evaluations to compare model capability over time; it is a separate scale from the Intelligence Index and its values cannot be mixed with AAII. Artificial Analysis recommends the Intelligence Index for choosing a model today and the Progress Index for comparisons over longer periods.
 
-We reviewed 161 scored configurations on the public leaderboard, including deprecated entries. For each matched checkpoint we used the highest published score, rounded to one decimal, and kept the effort or fallback setting with the score. For example, Kimi K3 has a v5 result at Low effort. Muse Glimmer maps to Meta’s 30B checkpoint, and OpenRouter identifies Qwen3.8 Flash’s weights as Qwen3.8-Flash-Next. The Qwen3.8 27B point retains its instructor price. Of the 18 additions to the initial 49-dot December chart, 16 restore October dots. [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models?deprecation=all) · [OpenRouter model catalog](https://openrouter.ai/api/v1/models)
+For each matched release, `progress_index_v1.csv` records the highest available Progress Index score across evaluated efforts, rounded to one decimal, together with the evaluated model configuration and source. Matches require evidence of model or checkpoint identity: similar family names alone are insufficient. In particular, Ling 3.1 Flash 1019 is distinct from the catalog’s original Ling 3.1 Flash. All 162 plotted releases have measured usage; there is no additional usage cutoff. The chart is limited to the matched releases and activity snapshot; it does not represent all available AI models. The Qwen3.8 27B teaching price remains an override.
 
-**Amazon Ergo** is labeled in all five views. Amazon announced its open weights on December 1 in Las Vegas, December 2 in Singapore. Its score is **38.0**. At the standard $1 per million input and $3 per million output, the 100K-input/8K-output task costs **$0.124**. The hardware view uses the 1.1T total parameter count for its indicative ≤S$500k band. [Amazon announcement](https://www.aboutamazon.com/amazon-ergo) · [AWS pricing](https://aws.amazon.com/products/ergo/pricing/) · [Ergo evaluation](https://artificialanalysis.ai/models/amazon-ergo)
+**Amazon Ergo** scores **323.4** on the Progress Index. At its standard $1 per million input and $3 per million output, the 100K-input/8K-output task costs **$0.124**. It recorded **26,760,415,067 tokens on December 1**. A launch-day placeholder is retained only if a later refresh has no measurement. [Amazon announcement](https://www.aboutamazon.com/amazon-ergo) · [Ergo evaluation](https://artificialanalysis.ai/models/amazon-ergo) · [OpenRouter activity](https://openrouter.ai/amazon/ergo-1.0#activity)
 
-Bubble sizes use observed **prompt plus completion tokens** for the standard variant in that same 30-day window. Totals include only complete UTC days and are lower bounds where a daily record is missing. Three plotted models have missing dates after listing: Ling 3.2 Air, Mi:dm K 3.0 Pro and LFM3-1.7B. Newly launched models accumulate volume only after listing. Ergo recorded **26,760,415,067 tokens on December 1**, its launch day, so it has a measured bubble. Across the full 204-row price table, the activity endpoint returned observations for 183 models. The 21 delisted rows carry an unavailable-volume sentinel. The saved per-model evidence includes the observation window, missing dates and retrieval timestamps. The `inclusion` field records historical selection, and the active volume rank is blank. [OpenRouter activity evidence](openrouter_activity.csv) · [Ergo on OpenRouter](https://openrouter.ai/amazon/ergo-1.0#activity)
+Bubble sizes use observed prompt plus completion tokens for the standard variant over the 30 complete UTC days from November 2 through December 1, 2026. Missing daily records make totals lower bounds; newly listed models accumulate usage only after listing. Across the full 204-row price table, the activity endpoint returned observations for 183 models; 21 absent catalog rows have an unavailable-volume sentinel. See [activity evidence](openrouter_activity.csv) for dates and retrieval timestamps.
 
-The review included Claude Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Neon, Carbon and Hydrogen, Kimi K3.1 Pro, and the DeepSeek V4.1 Flash 1017 checkpoint. GLM-5.4 and Tencent Hy4 Flash had catalog prices but no verified v5 scores in the reviewed snapshot. ERNIE 5.5 Flash Preview was free-only. Ling 3.1 Flash 1019 had no exact catalog checkpoint match.
+The filenames and the legacy `aaii` column retain their historical names for compatibility. The current plot reads `progress_index_v1`; `aaii` remains a separate historical Intelligence Index field. The earlier Intelligence Index v5.0.2 edition had 67 plotted releases; its scored rows and usage evidence remain in [aaii_v5.csv](aaii_v5.csv) and [the dated v5 snapshot](snapshots/v5-model-volumes-2026-12-01.csv). Do not compare or combine these two index scales.
 
-**Label choices.** Label the models that improve the best score available as task cost rises, from Qwen3.8 27B at its teaching price through Claude Fable 5.2. Also name Amazon Ergo for the launch, Kimi K3.1 Pro as the highest-scoring matched open model, and GPT-6.2 Astra for a same-price comparison with Fable 5.2 ($1.12 per task for each). Retire the older Fable, Astra, Sol and Kimi labels. Leave Gemini 4 Argon, Grok 4.7, GLM 5.3/Flash, and Claude Sonnet/Opus 5.5 visible as dots. Their price and score are already covered by a higher-scoring labeled model at the same or lower cost in this edition.
-
-Rebuild the dataset with `python3 build_dataset.py`. Active scores and evaluated weight availability come from `aaii_v5.csv`. Earlier scores and their historical notes are archived in `model_overrides.csv`.
-
-Refresh the current chart from the public catalog and per-model activity feeds with the following commands. The scored checkpoint list is curated separately. The dated matched CSV preserves the December 1 observation window.
+Reproduce the committed snapshot with:
 
 ```sh
-python3 refresh_prices.py --catalog-only
-python3 refresh_activity.py
 python3 build_dataset.py
-python3 refresh_dates.py
 uv run make_chart.py
 ```
 
+To refresh catalog prices and activity before rebuilding, run `python3 refresh_prices.py --catalog-only`, `python3 refresh_activity.py`, and `python3 refresh_dates.py`. The score snapshot is curated separately; these commands do not independently update Progress Index scores. Age colors use the saved catalog or rankings date in `refresh_meta.json`.
+
 ## Historical chart data
+
+The sections below document the earlier Intelligence Index editions and their then-current datasets, labels, rendering, hardware coverage, and refresh procedures. Their present-tense descriptions are historical and do not describe the default Progress Index edition above.
 
 Price per task (100K input / 8K output tokens) versus the Artificial Analysis Intelligence Index. The 2026-09-30 refresh has 183 rows: 168 families ranked from OpenRouter's censored daily top-50 feed, plus 15 catalog models that have a real benchmark score but no measured rank. All 101 previous rows are inside the ranked 168. Nothing in this table is a fabricated top-200 rank.
 

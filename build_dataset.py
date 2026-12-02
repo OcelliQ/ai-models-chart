@@ -9,8 +9,8 @@ historical selection reason, and ``volume_rank`` is blank. Check
 External prices and instructor overrides are identified by ``price_status``.
 
 ``model_overrides.csv`` holds AAII, open weights, country, and display name.
-Its legacy scores remain archived. The active score, evaluated configuration and
-weights status come from the versioned aaii_v5.csv snapshot.
+The chart uses progress_index_v1.csv for Progress Index scores and evaluated
+configurations. aaii_v5.csv supplies the separate Intelligence Index column.
 
 Produces ``models.csv`` plus ``price_per_task_100k_in_8k_out``.
 """
@@ -33,6 +33,7 @@ FIELDS = [
     "price_per_m_output",
     "price_per_task_100k_in_8k_out",
     "aaii",
+    "progress_index_v1",
     "open_weights",
     "country",
     "avg_monthly_tokens",
@@ -53,7 +54,9 @@ def main():
     overrides = {row["canonical_id"]: row for row in csv.DictReader(OVERRIDES.open())}
 
     with (HERE / "aaii_v5.csv").open() as handle:
-        scores = {row["canonical_id"]: row for row in csv.DictReader(handle)}
+        intelligence = {row["canonical_id"]: row for row in csv.DictReader(handle)}
+    with (HERE / "progress_index_v1.csv").open() as handle:
+        progress = {row["canonical_id"]: row for row in csv.DictReader(handle)}
 
     only_live = set(live) - set(overrides)
     only_overrides = set(overrides) - set(live)
@@ -74,10 +77,11 @@ def main():
     out_rows = []
     for canonical_id, live_row in live.items():
         override = overrides.get(canonical_id, {})
-        score = scores.get(canonical_id, {})
+        aaii = intelligence.get(canonical_id, {})
+        score = progress.get(canonical_id, {})
         notes = ""
         if score:
-            notes = f"AAII v5.0.2: {score['evaluated_model']}. {score['source_url']}"
+            notes = f"Progress Index v1: {score['evaluated_model']}. {score['source_url']}"
         if live_row["price_status"] == "override":
             notes += " Price is an instructor override."
         price_in = float(live_row["price_per_m_input"])
@@ -92,8 +96,9 @@ def main():
                 "price_per_m_input": live_row["price_per_m_input"],
                 "price_per_m_output": live_row["price_per_m_output"],
                 "price_per_task_100k_in_8k_out": round(price_per_task, 4),
-                "aaii": score.get("aaii", ""),
-                "open_weights": score.get("open_weights", override.get("open_weights", "")),
+                "aaii": aaii.get("aaii", ""),
+                "progress_index_v1": score.get("progress_index_v1", ""),
+                "open_weights": (score or aaii or override).get("open_weights", ""),
                 "country": override.get("country", ""),
                 "avg_monthly_tokens": live_row["avg_monthly_tokens"],
                 "context_length": live_row["context_length"],
@@ -114,9 +119,9 @@ def main():
         writer.writeheader()
         writer.writerows(out_rows)
 
-    scored = sum(1 for row in out_rows if row["aaii"])
+    scored = sum(1 for row in out_rows if row["progress_index_v1"])
     observed = sum(row["volume_status"] == "observed" for row in out_rows)
-    print(f"wrote {len(out_rows)} models to {OUT} ({scored} scored, {observed} with observed usage)")
+    print(f"wrote {len(out_rows)} models to {OUT} ({scored} with Progress Index scores, {observed} with observed usage)")
 
 
 if __name__ == "__main__":
