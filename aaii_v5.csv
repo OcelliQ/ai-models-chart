@@ -1,0 +1,68 @@
+canonical_id,aaii,evaluated_model,source_url,open_weights
+anthropic/claude-fable-5.2,64.8,"Claude Fable 5.2 (Max, Default Fallback)",https://artificialanalysis.ai/models/claude-fable-5-2,false
+openai/gpt-6.2-astra,62.2,GPT-6.2 Astra (Max),https://artificialanalysis.ai/models/gpt-6-2-astra,false
+google/gemini-4-neon,61.5,Gemini 4 Neon (Xhigh),https://artificialanalysis.ai/models/gemini-4-neon,false
+google/gemini-4-carbon,60.1,Gemini 4 Carbon (High),https://artificialanalysis.ai/models/gemini-4-carbon,false
+anthropic/claude-opus-5.5,59.1,"Claude Opus 5.5 (Max, Default Fallback)",https://artificialanalysis.ai/models/claude-opus-5-5,false
+openai/gpt-6.2-sol,57.3,GPT-6.2 Sol (Max),https://artificialanalysis.ai/models/gpt-6-2-sol,false
+openai/gpt-6-astra,56.9,GPT-6 Astra (Max),https://artificialanalysis.ai/models/gpt-6-astra,false
+anthropic/claude-sonnet-5.5,54.7,"Claude Sonnet 5.5 (Max, Default Fallback)",https://artificialanalysis.ai/models/claude-sonnet-5-5,false
+openai/gpt-6.1-sol,54.7,GPT-6.1 Sol (Max),https://artificialanalysis.ai/models/gpt-6-1-sol,false
+google/gemini-4-hydrogen,54.1,Gemini 4 Hydrogen (Xhigh),https://artificialanalysis.ai/models/gemini-4-hydrogen,false
+openai/gpt-6.1-terra,51.4,GPT-6.1 Terra (Max),https://artificialanalysis.ai/models/gpt-6-1-terra,false
+google/gemini-4-argon,50.5,Gemini 4 Argon (High),https://artificialanalysis.ai/models/gemini-4-argon,false
+anthropic/claude-fable-5.1,50.0,"Claude Fable 5.1 (Xhigh, Default Fallback)",https://artificialanalysis.ai/models/claude-fable-5-1,false
+moonshotai/kimi-k3.1-pro,46.6,Kimi K3.1 Pro,https://artificialanalysis.ai/models/kimi-k3-1-pro,true
+anthropic/claude-opus-5,44.2,Claude Opus 5 (Max),https://artificialanalysis.ai/models/claude-opus-5,false
+openai/gpt-6-sol,44.1,GPT-6 Sol (Max),https://artificialanalysis.ai/models/gpt-6-sol,false
+meta/muse-wonder,43.7,Muse Wonder (Max),https://artificialanalysis.ai/models/muse-wonder,false
+qwen/qwen4-max,42.8,Qwen4 Max,https://artificialanalysis.ai/models/qwen4-max,false
+stepfun/step-5,40.4,Step 5,https://artificialanalysis.ai/models/step-5,false
+amazon/ergo-1.0,38.0,Amazon Ergo,https://artificialanalysis.ai/models/amazon-ergo,true
+meta/muse-spark-1.3,36.6,Muse Spark 1.3 (Max),https://artificialanalysis.ai/models/muse-spark-1-3,false
+anthropic/claude-haiku-5.5,36.5,Claude Haiku 5.5 (Max),https://artificialanalysis.ai/models/claude-haiku-5-5,false
+meta/muse-ember,36.1,Muse Ember (Max),https://artificialanalysis.ai/models/muse-ember,false
+x-ai/grok-4.7,35.4,Grok 4.7 (Xhigh),https://artificialanalysis.ai/models/grok-4-7,false
+tencent/hy4,34.6,Tencent Hy4,https://artificialanalysis.ai/models/tencent-hy4,true
+qwen/qwen3.8-max-0902,33.7,Qwen3.8 Max (0902),https://artificialanalysis.ai/models/qwen3-8-max,false
+deepseek/deepseek-v4.1-flash-1017,32.4,DeepSeek V4.1 Flash 1017 (Max),https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017,true
+openai/gpt-5.6-terra,32.2,GPT-5.6 Terra (Max),https://artificialanalysis.ai/models/gpt-5-6-terra,false
+z-ai/glm-5.3,31.6,GLM-5.3 (Max),https://artificialanalysis.ai/models/glm-5-3,true
+x-ai/grok-4.6,31.0,Grok 4.6 (Xhigh),https://artificialanalysis.ai/models/grok-4-6,false
+google/gemini-3.8-flash,30.7,Gemini 3.8 Flash (High),https://artificialanalysis.ai/models/gemini-3-8-flash,false
+thinkingmachines/inkling-2-small,30.7,Inkling 2 Small,https://artificialanalysis.ai/models/inkling-2-small,true
+xiaomi/mimo-v2.6-pro,29.9,MiMo-V2.6-Pro,https://artificialanalysis.ai/models/mimo-v2-6-pro,true
+minimax/minimax-m3.1-flash,29.1,MiniMax-M3.1-Flash,https://artificialanalysis.ai/models/minimax-m3-1-flash,true
+stepfun/step-5-preview,28.5,Step 5 Preview,https://artificialanalysis.ai/models/step-5-preview,true
+qwen/qwen3.8-flash,28.5,Qwen3.8-Flash-Next,https://artificialanalysis.ai/models/qwen3-8-flash-next,true
+openai/gpt-6-luna,27.9,GPT-6 Luna (Max),https://artificialanalysis.ai/models/gpt-6-luna,false
+z-ai/glm-5.3-flash,27.7,GLM-5.3-Flash (Max),https://artificialanalysis.ai/models/glm-5-3-flash,true
+xiaomi/mimo-v2.6-flash,26.8,MiMo-V2.6-Flash,https://artificialanalysis.ai/models/mimo-v2-6-flash,true
+mistralai/mistral-large-4-0,26.1,Mistral Large 4 (High),https://artificialanalysis.ai/models/mistral-large-4,true
+meta/muse-spark-open,24.9,Muse Spark Open (Xhigh),https://artificialanalysis.ai/models/muse-spark-open,true
+openai/gpt-5.6-luna,23.8,GPT-5.6 Luna (Max),https://artificialanalysis.ai/models/gpt-5-6-luna,false
+inclusionai/ling-3.2-air,23.4,Ling-3.2-air,https://artificialanalysis.ai/models/ling-3-2-air,true
+deepseek/deepseek-v4-pro-0813,23.1,DeepSeek V4 Pro 0813 (Max),https://artificialanalysis.ai/models/deepseek-v4-pro,true
+thinkingmachines/inkling-2-mini,20.1,Inkling 2 Mini,https://artificialanalysis.ai/models/inkling-2-mini,true
+qwen/qwen3.8-27b,20.1,Qwen3.8 27B (Xhigh),https://artificialanalysis.ai/models/qwen3-8-27b,true
+minimax/minimax-m3,19.0,MiniMax-M3,https://artificialanalysis.ai/models/minimax-m3,true
+reflection/beam-1.0-501b-a23b,17.7,Beam 1.0,https://artificialanalysis.ai/models/reflection-beam,true
+moonshotai/kimi-k3,17.4,Kimi K3 (Low),https://artificialanalysis.ai/models/kimi-k3,true
+upstage/solar-pro4,14.2,Solar Pro 4,https://artificialanalysis.ai/models/solar-pro-4,false
+nvidia/nemotron-3.5-super-vl,13.6,Nemotron 3.5 Super VL,https://artificialanalysis.ai/models/nemotron-3-5-super-vl,true
+thinkingmachines/inkling-small,12.9,Inkling Small,https://artificialanalysis.ai/models/inkling-small,true
+thinkingmachines/inkling,12.5,Inkling (Xhigh),https://artificialanalysis.ai/models/inkling,true
+nvidia/nemotron-3-ultra-550b-a55b,11.8,Nemotron 3 Ultra 550B A55B (Reasoning),https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b,true
+google/gemini-3.5-flash-lite,11.7,Gemini 3.5 Flash-Lite,https://artificialanalysis.ai/models/gemini-3-5-flash-lite,false
+kt/midm-k-3.0-pro,10.6,Mi:dm K 3.0 Pro,https://artificialanalysis.ai/models/midm-k-3-0-pro,false
+anthropic/claude-haiku-4.5,7.4,Claude 4.5 Haiku (Reasoning),https://artificialanalysis.ai/models/claude-4-5-haiku,false
+meta/muse-glimmer-30b,6.3,Muse Glimmer (High),https://artificialanalysis.ai/models/muse-glimmer,true
+cohere/command-a-plus,6.2,Command A+,https://artificialanalysis.ai/models/command-a-plus,true
+google/gemini-3.1-flash-lite,6.2,Gemini 3.1 Flash-Lite,https://artificialanalysis.ai/models/gemini-3-1-flash-lite,false
+liquid/lfm-3-1.7b,6.0,LFM3-1.7B,https://artificialanalysis.ai/models/lfm3-1-7b,true
+nvidia/nemotron-3.5-lightning,5.5,Nemotron 3.5 Lightning,https://artificialanalysis.ai/models/nemotron-3-5-lightning,true
+mistralai/mistral-medium-3-5,4.6,Mistral Medium 3.5,https://artificialanalysis.ai/models/mistral-medium-3-5,true
+google/gemma-4-31b-it,4.4,Gemma 4 31B (Reasoning),https://artificialanalysis.ai/models/gemma-4-31b,true
+mistralai/mistral-small-2603,4.3,Mistral Small 4 (Reasoning),https://artificialanalysis.ai/models/mistral-small-4,true
+google/gemma-4-26b-a4b-it,4.0,Gemma 4 26B A4B (Reasoning),https://artificialanalysis.ai/models/gemma-4-26b-a4b,true
+openai/gpt-oss-120b,3.8,gpt-oss-120b (High),https://artificialanalysis.ai/models/gpt-oss-120b,true

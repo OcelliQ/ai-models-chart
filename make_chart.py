@@ -49,7 +49,7 @@ The fourth variant, cost-vs-aaii-by-age, colors the same points by months
 since OpenRouter listing using model_dates.csv and the first 70% of Plasma,
 reversed (orange = recent, full purple = 12 months or older). Listing date is a launch-date proxy, not
 an official release date. Age is measured in days / (365.2425 / 12), relative
-to rankings_meta.end_date in refresh_meta.json, not the wall clock. Unknown
+to the latest saved catalog or rankings date in refresh_meta.json. Unknown
 dates remain plotted in gray.
 
 Requires Python 3.11 or newer. Run with: uv run make_chart.py
@@ -167,31 +167,26 @@ SAFETY = 0.995  # shrink slightly so nothing overflows/clips at the page edge
 FIG_W_IN = (CONTENT_W_PT * SAFETY) / 72
 FIG_H_IN = (CONTENT_H_PT * SAFETY) / 72
 
-# always labelled regardless of Pareto-frontier membership
+# Named reference models, whether or not they sit on the frontier.
 ALWAYS_LABEL = {
-    "anthropic/claude-fable-5.1", "openai/gpt-6-astra", "qwen/qwen3.8-27b",
-    "moonshotai/kimi-k3",  # priciest open-weights model, not on the frontier
-    "anthropic/claude-opus-5.5", "anthropic/claude-sonnet-5.5",
-    "z-ai/glm-5.3-flash", "z-ai/glm-5.3",
-    "openai/gpt-6.1-sol", "x-ai/grok-4.7", "google/gemini-4-argon",
-    "meta/muse-spark-1.3",
+    "amazon/ergo-1.0",
+    "moonshotai/kimi-k3.1-pro",
+    "openai/gpt-6.2-astra",
 }
-NEVER_LABEL = {
-    "anthropic/claude-fable-5", "x-ai/grok-4.6", "x-ai/grok-4.5",
-    "openai/gpt-5.6-sol", "openai/gpt-6-sol", "openai/gpt-6-luna",
-    "xiaomi/mimo-v2.6-flash",
-}
+NEVER_LABEL = set()
 # Position labels around crowded points.
 LABEL_PLACEMENTS = {
-    "z-ai/glm-5.3-flash": ((0, 22), "center"),
-    "google/gemini-4-argon": ((-12, 0), "right"),
-    "openai/gpt-6.1-sol": ((6, 0), "left"),
-    "x-ai/grok-4.7": ((-6, 32), "right"),
-    "moonshotai/kimi-k3": ((-36, 0), "right"),
-    "z-ai/glm-5.3": ((0, -22), "center"),
-    "openai/gpt-6-astra": ((6, 10), "left"),
-    "anthropic/claude-fable-5.1": ((-14, 10), "right"),
-    "meta/muse-spark-1.3": ((-6, 5), "right"),
+    "qwen/qwen3.8-27b": ((20, 0), "left"),
+    "deepseek/deepseek-v4.1-flash-1017": ((-20, 0), "right"),
+    "anthropic/claude-haiku-5.5": ((0, 20), "right"),
+    "moonshotai/kimi-k3.1-pro": ((0, 20), "right"),
+    "openai/gpt-6.1-terra": ((0, 20), "right"),
+    "google/gemini-4-hydrogen": ((0, 20), "right"),
+    "openai/gpt-6.2-sol": ((0, 20), "right"),
+    "google/gemini-4-neon": ((0, 20), "right"),
+    "anthropic/claude-fable-5.2": ((-14, 0), "right"),
+    "openai/gpt-6.2-astra": ((0, -20), "right"),
+    "amazon/ergo-1.0": ((-14, 0), "right"),
 }
 
 # marker size encodes avg_monthly_tokens, log-scaled, capped at a max
@@ -224,6 +219,7 @@ def prepare_rows():
         r for r in rows
         if r["aaii"] and r["price_per_task_100k_in_8k_out"]
         and float(r["price_per_task_100k_in_8k_out"]) > 0
+        and (r["volume_status"] == "observed" or r["canonical_id"] == "amazon/ergo-1.0")
     ]
 
     for r in rows:
@@ -231,20 +227,18 @@ def prepare_rows():
         r["_aaii"] = float(r["aaii"])
         r["_lab"] = LAB_NAMES.get(r["canonical_id"].split("/")[0], r["canonical_id"].split("/")[0])
 
-    # a couple of manually-pinned rows have avg_monthly_tokens=0 (not ranked
-    # by real volume); floor them at half the smallest real volume so the
-    # log scale below stays defined
-    # Nominal placeholders do not set the observed-volume scale.
-    volumes = [int(r["avg_monthly_tokens"]) for r in rows if r.get("volume_status") != "nominal"]
-    floor_volume = min(v for v in volumes if v > 0) / 2
+    measured = [int(r["avg_monthly_tokens"]) for r in rows if r["volume_status"] == "observed"]
+    positive = [v for v in measured if v > 0]
+    floor_volume = min(positive, default=1) / 2
     for r in rows:
-        r["_volume"] = floor_volume if r.get("volume_status") == "nominal" else max(int(r["avg_monthly_tokens"]), floor_volume)
+        tokens = int(r["avg_monthly_tokens"]) if r["volume_status"] == "observed" else 0
+        r["_volume"] = max(tokens, floor_volume)
 
-    log_min = math.log10(min(r["_volume"] for r in rows))
-    log_max = math.log10(max(r["_volume"] for r in rows))
+    log_min = math.log10(min((r["_volume"] for r in rows), default=1))
+    log_max = math.log10(max((r["_volume"] for r in rows), default=1))
 
     def size_for_volume(volume):
-        t = (math.log10(volume) - log_min) / (log_max - log_min)
+        t = (math.log10(volume) - log_min) / (log_max - log_min) if log_max > log_min else 0
         diameter_px = MIN_MARKER_PX + t * (MAX_MARKER_PX - MIN_MARKER_PX)
         return _diameter_px_to_s(diameter_px)
 
@@ -259,10 +253,21 @@ def compute_labels(rows):
     ALWAYS_LABEL, restricted to whatever subset of rows is passed in -- so a
     filtered chart (e.g. open-weights only) doesn't label a point that isn't
     actually plotted on it."""
+    # For equal prices only the highest-scoring point can be on the frontier.
+    # Group first so CSV order cannot accidentally admit a lower-scoring point.
+    by_price = {}
+    for r in rows:
+        by_price.setdefault(r["_price"], []).append(r)
     frontier = []
-    for r in sorted(rows, key=lambda r: r["_price"]):
-        if not frontier or r["_aaii"] > frontier[-1]["_aaii"]:
-            frontier.append(r)
+    best_score = -math.inf
+    for price in sorted(by_price):
+        best_at_price = max(
+            by_price[price], key=lambda r: (r["_aaii"], r["canonical_id"])
+        )
+        highest = best_at_price["_aaii"]
+        if highest > best_score:
+            frontier.append(best_at_price)
+            best_score = highest
 
     to_label = list(frontier)
     labelled_ids = {r["canonical_id"] for r in to_label}
@@ -274,12 +279,26 @@ def compute_labels(rows):
 
 
 def snapshot_as_of():
-    """Measure listing age against the committed rankings window, not the wall clock."""
+    """Use the newest available catalog or rankings snapshot date."""
     meta = json.loads((HERE / "refresh_meta.json").read_text())
-    end = (meta.get("rankings_meta") or {}).get("end_date")
-    if not end:
-        raise SystemExit("refresh_meta.json is missing rankings_meta.end_date")
-    return date.fromisoformat(end)
+    candidates = []
+    rankings_end = (meta.get("rankings_meta") or {}).get("end_date")
+    if rankings_end:
+        candidates.append(date.fromisoformat(rankings_end))
+    # Catalog-only refreshes can be newer than the rankings snapshot. Support
+    # both current and older metadata key names, then use retrieved_at as the
+    # catalog snapshot date for a full refresh.
+    catalog_meta = meta.get("catalog_refresh") or {}
+    for key in ("as_of", "refreshed_at", "retrieved_at", "checked_at"):
+        value = catalog_meta.get(key)
+        if value:
+            candidates.append(date.fromisoformat(value[:10]))
+    retrieved_at = meta.get("retrieved_at")
+    if retrieved_at:
+        candidates.append(date.fromisoformat(retrieved_at[:10]))
+    if not candidates:
+        raise SystemExit("refresh_meta.json has no catalog or rankings snapshot date")
+    return max(candidates)
 
 
 def atomic_savefig(fig, path, **kwargs):
@@ -364,11 +383,6 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
     for r in to_label:
         label = r["display_name"]
         offset, alignment = LABEL_PLACEMENTS.get(r["canonical_id"], ((6, 5), "left"))
-        if hardware_tiers is not None:
-            if r["canonical_id"] == "deepseek/deepseek-v4.1-flash":
-                offset, alignment = ((-6, 8), "right")
-            elif r["canonical_id"] == "moonshotai/kimi-k3":
-                label = "Kimi K3 (2.8T)"
         ax.annotate(
             label,
             (r["_price"], r["_aaii"]),
@@ -379,8 +393,8 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
             color=INK_SECONDARY,
             arrowprops={"arrowstyle": "-", "color": INK_SECONDARY, "linewidth": 0.5}
             if r["canonical_id"] in {
-                "anthropic/claude-fable-5.1", "z-ai/glm-5.3-flash",
-                "moonshotai/kimi-k3", "x-ai/grok-4.7",
+                "amazon/ergo-1.0", "moonshotai/kimi-k3.1-pro",
+                "openai/gpt-6.2-astra",
             } else None,
             zorder=4,
         )
@@ -391,7 +405,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         color=INK_SECONDARY, fontsize=13,
     )
     ax.set_ylabel(
-        "Artificial Analysis Intelligence Index",
+        "Artificial Analysis Intelligence Index v5",
         color=INK_SECONDARY, fontsize=13,
     )
 
@@ -404,7 +418,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
     ax.tick_params(colors=INK_MUTED, labelsize=11)
 
     ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"${v:.3f}" if v < 0.01 else f"${v:.2f}"))
-    ax.set_ylim(top=60)
+    ax.set_ylim(top=70)
 
     if age_as_of is not None:
         prior_scores = [
@@ -417,10 +431,10 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
             ax.axhline(prior_max, color=INK_SECONDARY, linewidth=1.1, linestyle="--", zorder=2)
             cutoff_label = f"{INTELLIGENCE_CUTOFF.day} {INTELLIGENCE_CUTOFF:%b %Y}"
             ax.text(
-                0.02, prior_max + 1,
+                0.98, prior_max + 1,
                 f"Highest intelligence prior to {cutoff_label}",
                 transform=ax.get_yaxis_transform(), color=INK_SECONDARY,
-                fontsize=9.5, va="bottom", zorder=5,
+                fontsize=9.5, va="bottom", ha="right", zorder=5,
             )
 
     if hardware_tiers is not None:
@@ -443,7 +457,7 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         ax.legend(loc="lower right", frameon=False, fontsize=9.5, labelcolor=INK_PRIMARY)
 
     # Keep the size explanation inside the plot on every chart variant.
-    text_props = {"color": INK_SECONDARY, "fontsize": 9.5}
+    text_props = {"color": INK_SECONDARY, "fontsize": 8.5}
     small_circle = DrawingArea(6, 12)
     small_circle.add_artist(Circle((3, 6), 2, fill=False, edgecolor=INK_SECONDARY))
     large_circle = DrawingArea(12, 12)
@@ -458,8 +472,8 @@ def render(rows, to_label, groups, stem, age_as_of=None, marker_alpha=0.85, hard
         align="center", pad=0, sep=4,
     )
     note = AnchoredOffsetbox(
-        loc="lower left", child=size_note, frameon=False,
-        bbox_to_anchor=(0.015, 0.015), bbox_transform=ax.transAxes,
+        loc="upper left", child=size_note, frameon=False,
+        bbox_to_anchor=(0.015, 0.99), bbox_transform=ax.transAxes,
         borderpad=0, pad=0.3,
     )
     note.set_zorder(5)

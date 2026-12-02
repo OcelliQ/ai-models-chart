@@ -28,11 +28,11 @@ A new coloring is another `render()` call in `main()`. Plot the same rows. Chang
 - `ALWAYS_LABEL`, `NEVER_LABEL`, and `LABEL_PLACEMENTS` in `make_chart.py` control names.
 - `TOP_LABS` and `TOP_LABS_OPEN` choose which labs get their own color. Everyone else is "Other".
 - `CONTENT_W_PT` and `CONTENT_H_PT` are the figure size. Leave them when only the data changes.
-- The plotted table is `models.csv`, built by `build_dataset.py` from `openrouter_live.csv` and `model_overrides.csv`.
-- The age chart reads `model_dates.csv` and measures months against `rankings_meta.end_date` in `refresh_meta.json`.
+- The plotted table is `models.csv`, built by `build_dataset.py` from `openrouter_live.csv`, `model_overrides.csv`, and the current score snapshot `aaii_v5.csv`.
+- The age chart reads `model_dates.csv` and measures months against the latest catalog or rankings date in `refresh_meta.json`.
 - The hardware chart reads `model_hardware.csv`, rebuilt from `hardware-research/` and `hosting_tiers.json` at render time.
 
-`python3 refresh_all.py --env-file .env` updates prices, volumes, and listing dates for models already in the table. It preserves curated intelligence scores. It needs `OPENROUTER_API_KEY` and is not part of CI.
+The December chart uses public per-model activity. Run `python3 refresh_prices.py --catalog-only`, `python3 refresh_activity.py`, `python3 build_dataset.py`, `python3 refresh_dates.py`, and the renderer to refresh it. The older authenticated `refresh_all.py` workflow measures volume from the censored rankings feed.
 
 ## Checks
 

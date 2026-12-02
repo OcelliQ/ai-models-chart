@@ -358,5 +358,12 @@
     "openrouter_id": "ibm-granite/granite-4.2-8b",
     "volume_rank": "",
     "observed_days": ""
+  },
+  {
+    "canonical_id": "amazon/ergo-1.0",
+    "display_name": "Amazon Ergo",
+    "open_weights": "true",
+    "context_length": "1048576",
+    "openrouter_id": "amazon/ergo-1.0"
   }
 ]

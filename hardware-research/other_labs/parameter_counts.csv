@@ -1,4 +1,5 @@
 canonical_id,total_params_b,backbone_params_b,lookup_params_b,count_status,sources,checked_on,notes
+amazon/ergo-1.0,1100,,,sourced,https://huggingface.co/Amazon-FMR/Ergo,2026-12-02,The official model card reports 1.1T total parameters and 55B active per token. Hosting estimates use the full 1.1T count.
 arcee-ai/trinity-large-thinking,398.0,,,sourced,https://huggingface.co/arcee-ai/Trinity-Large-Thinking,2026-10-02,Official exact-version card reports total parameter count; source does not separately quantify backbone vs lookup-table parameters.
 cohere/command-a,111.0,,,sourced,https://huggingface.co/CohereLabs/c4ai-command-a-03-2025,2026-10-02,Official exact-version card reports total parameter count; source does not separately quantify backbone vs lookup-table parameters.
 google/gemma-4-26b-a4b-it,25.2,,,sourced,https://huggingface.co/google/gemma-4-26B-A4B-it,2026-10-02,Official exact-version card reports total parameter count; source does not separately quantify backbone vs lookup-table parameters.
